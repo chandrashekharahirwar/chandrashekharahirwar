@@ -1,6 +1,6 @@
 # Profile maintenance
 
-The public profile reads [README.md](README.md) from `main`. The illustrations in [assets](assets) are original SVGs. Their motion is CSS only, with a static view for readers who prefer reduced motion. The banner and activity card each have a compact version for small screens.
+GitHub displays [README.md](README.md) from the main branch. The profile uses native Markdown. Visitors can expand the event history and GitHub activity separately. The earlier illustrations in [assets](assets) are kept for reference and are not loaded by the profile.
 
 ## Refresh activity
 
@@ -12,6 +12,4 @@ The workflow uses the built-in GitHub token with `contents: write` to publish fo
 - Top languages are ranked by bytes across up to 100 recently updated public, non-fork repositories owned by the profile, using up to 10 languages per repository. This measures repository contents, not skill level.
 - [Platane/snk](https://github.com/Platane/snk) creates the two contribution snakes. [GitHub Pages Action](https://github.com/crazy-max/ghaction-github-pages) publishes the files. No separate Pages site or personal token is required.
 
-The Zone 2 graphic illustrates the [ResQMine simulator](https://github.com/chandrashekharahirwar/ResQMine/blob/main/simulation/simulator.js) and [scoring rules](https://github.com/chandrashekharahirwar/ResQMine/blob/main/backend/src/services/riskEngine.js). It displays a sample, with no connection to sensor hardware or messaging services.
-
-Project links, roles, GitHub achievements and the RoadSOS pull request count in the prose are maintained manually. The profile view counter is an estimate from Komarev.
+Update the project descriptions, experience, event list and RoadSOS pull request count in README.md when they change.
