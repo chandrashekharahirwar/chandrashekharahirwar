@@ -1,18 +1,17 @@
-# Install the profile README
+# Profile maintenance
 
-1. Open https://github.com/chandrashekharahirwar/chandrashekharahirwar (your profile repository).
-2. Keep a copy of your existing README and any existing workflows before replacing anything.
-3. Upload the supplied README.md, assets/banner.svg and .github/workflows/snake.yml to the root of that repository. Keep the exact folder structure. Do not upload the ZIP itself.
-4. Commit changes to the default branch. The profile repository must be public for the profile README to display.
-5. Open the repository's **Actions** tab, enable workflows if prompted, select **Generate contribution snake**, then **Run workflow**.
-6. When it succeeds, an `output` branch should contain the light and dark SVGs. Refresh your GitHub profile.
+The public profile reads [README.md](README.md) from `main`. The illustrations in [assets](assets) are original SVGs. Their motion is CSS only, with a static view for readers who prefer reduced motion. The banner and activity card each have a compact version for small screens.
 
-If publishing the snake fails, check that Actions are allowed in repository Settings → Actions → General and that the workflow token can write repository contents. The workflow explicitly requests only contents: write. It does not require you to create a personal access token or make a GitHub Pages website. If a policy prevents publishing to the output branch, follow the repository's policy rather than disabling protections.
+## Refresh activity
 
-The contribution snake runs once daily (02:27 UTC) and manually on demand. Never overwrite an existing output branch containing unrelated files; change the workflow's target_branch and both README snake URLs together if needed.
+[Refresh contribution skyline and snake](https://github.com/chandrashekharahirwar/chandrashekharahirwar/actions/workflows/snake.yml) runs daily at 02:27 UTC (07:57 IST). It also runs after changes to the workflow or its renderer on `main`. To refresh manually, open that workflow, select **Run workflow**, then choose `main`.
 
-The custom banner is self-hosted in the repository and animated using SVG. The typing effect, badges, visitor counter and analytics cards use external image providers and may be cached, rate-limited or temporarily unavailable. The visitor counter begins tracking from its own service and is not GitHub's official visitor total. Language cards measure public repository languages, not proficiency.
+The workflow uses the built-in GitHub token with `contents: write` to publish four generated SVGs to [output](https://github.com/chandrashekharahirwar/chandrashekharahirwar/tree/output). That branch is reserved for generated files. If a build fails before publication, the previous images remain available. GitHub may cache the rendered profile.
 
-Public identity, education, interests, skills, achievements, LinkedIn and project information were checked against the GitHub profile and ResQMine repository on 21 December 2026. Web/project technologies are described as project technologies, not claimed expert-level skills. ResQMine is presented as a hackathon prototype, not a certified safety product. No hackathon win or employment claim has been added.
+- [activity.mjs](.github/scripts/activity.mjs) draws desktop and mobile skylines from GitHub's contribution calendar. Each block represents one day. A taller building means more contributions on a logarithmic scale. The current streak can end yesterday until the first contribution today. Best streak and totals cover the period shown.
+- Top languages are ranked by bytes across up to 100 recently updated public, non-fork repositories owned by the profile, using up to 10 languages per repository. This measures repository contents, not skill level.
+- [Platane/snk](https://github.com/Platane/snk) creates the two contribution snakes. [GitHub Pages Action](https://github.com/crazy-max/ghaction-github-pages) publishes the files. No separate Pages site or personal token is required.
 
-Workflow documentation: https://github.com/Platane/snk and https://github.com/crazy-max/ghaction-github-pages
+The Zone 2 graphic illustrates the [ResQMine simulator](https://github.com/chandrashekharahirwar/ResQMine/blob/main/simulation/simulator.js) and [scoring rules](https://github.com/chandrashekharahirwar/ResQMine/blob/main/backend/src/services/riskEngine.js). It displays a sample, with no connection to sensor hardware or messaging services.
+
+Project links, roles, GitHub achievements and the RoadSOS pull request count in the prose are maintained manually. The profile view counter is an estimate from Komarev.
