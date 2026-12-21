@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="278" height="26" viewBox="0 0 278 26">
+  <title>Learning data structures and algorithms, Python, C/C++, embedded systems, Git and GitHub</title>
+  <defs>
+    <clipPath id="slice0"><rect class="word0" width="252" height="26"/></clipPath>
+    <clipPath id="slice1"><rect class="word1" width="144" height="26"/></clipPath>
+    <clipPath id="slice2"><rect class="word2" width="144" height="26"/></clipPath>
+    <clipPath id="slice3"><rect class="word3" width="126" height="26"/></clipPath>
+    
+  </defs>
+  <style>
+    text { font-family:ui-monospace,Consolas,"Liberation Mono",monospace; font-size:15px; font-weight:500; fill:#2474ba }
+    @media (prefers-color-scheme:dark){text{fill:#79c0ff}}
+    @media (prefers-reduced-motion:no-preference) {
+      .still{display:none}
+      @keyframes show{0%,24.99%{opacity:1}25%,100%{opacity:0}}
+      @keyframes type{0%,24%,100%{transform:scaleX(0)} 7%,21%{transform:scaleX(1)}}
+      .item0{animation:show 16s linear 0s infinite}
+      .word0{animation:type 16s steps(28,end) 0s infinite;transform-origin:0 0}
+      .caret0{animation:move0 16s steps(28,end) 0s infinite}
+      @keyframes move0{0%,24%,100%{transform:translateX(0)} 7%,21%{transform:translateX(252px)}}
+      .item1{animation:show 16s linear 4s infinite}
+      .word1{animation:type 16s steps(16,end) 4s infinite;transform-origin:0 0}
+      .caret1{animation:move1 16s steps(16,end) 4s infinite}
+      @keyframes move1{0%,24%,100%{transform:translateX(0)} 7%,21%{transform:translateX(144px)}}
+      .item2{animation:show 16s linear 8s infinite}
+      .word2{animation:type 16s steps(16,end) 8s infinite;transform-origin:0 0}
+      .caret2{animation:move2 16s steps(16,end) 8s infinite}
+      @keyframes move2{0%,24%,100%{transform:translateX(0)} 7%,21%{transform:translateX(144px)}}
+      .item3{animation:show 16s linear 12s infinite}
+      .word3{animation:type 16s steps(14,end) 12s infinite;transform-origin:0 0}
+      .caret3{animation:move3 16s steps(14,end) 12s infinite}
+      @keyframes move3{0%,24%,100%{transform:translateX(0)} 7%,21%{transform:translateX(126px)}}
+      
+    }
+  </style>
+  <g class="still">
+    <text y="17" x="0" style="font-size:13px" textLength="273" lengthAdjust="spacingAndGlyphs">DSA · Python · C/C++ · Embedded · Git/GitHub</text>
+  </g>
+  <g class="line item0" opacity="0">
+    <text x="0" y="18" clip-path="url(#slice0)" textLength="252" lengthAdjust="spacingAndGlyphs">Data structures &amp; algorithms</text>
+    <path class="caret0" d="M2 5v15" stroke="#0ca492" stroke-width="2"/>
+  </g>
+  <g class="line item1" opacity="0">
+    <text x="0" y="18" clip-path="url(#slice1)" textLength="144" lengthAdjust="spacingAndGlyphs">Python and C/C++</text>
+    <path class="caret1" d="M2 5v15" stroke="#0ca492" stroke-width="2"/>
+  </g>
+  <g class="line item2" opacity="0">
+    <text x="0" y="18" clip-path="url(#slice2)" textLength="144" lengthAdjust="spacingAndGlyphs">Embedded systems</text>
+    <path class="caret2" d="M2 5v15" stroke="#0ca492" stroke-width="2"/>
+  </g>
+  <g class="line item3" opacity="0">
+    <text x="0" y="18" clip-path="url(#slice3)" textLength="126" lengthAdjust="spacingAndGlyphs">Git and GitHub</text>
+    <path class="caret3" d="M2 5v15" stroke="#0ca492" stroke-width="2"/>
+  </g>
+  
+</svg>

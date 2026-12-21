@@ -2,31 +2,39 @@
 
 B.Tech CSE · LNCT Group of Colleges · 2025–2029 · [LinkedIn](https://www.linkedin.com/in/chandrashekhar-ahirwar-489b86385/)
 
-I build dashboards that help people understand alerts from connected devices, from underground sensors to crash detectors.
+I build dashboards that explain what triggered an alert, whether it came from a mine sensor or a vehicle crash detector.
+
+<a href="https://github.com/chandrashekharahirwar/ResQMine">
+  <picture>
+    <source media="(max-width: 620px)" srcset="./assets/motion/flow-mobile.svg" />
+    <img src="./assets/motion/flow.svg" width="100%" alt="ResQMine sends simulated sensor readings through MQTT to the dashboard. Open the project." />
+  </picture>
+</a>
 
 ## Selected projects
 
-**[<img src="./assets/motion/sensor.svg" width="20" height="20" align="center" alt="" /> ResQMine](https://github.com/chandrashekharahirwar/ResQMine)** · Mine safety  
+**[<img src="./assets/motion/sensor.svg" width="20" height="20" align="middle" alt="" /> ResQMine](https://github.com/chandrashekharahirwar/ResQMine)** · Mine safety  
 I [contributed to the system architecture](https://github.com/chandrashekharahirwar/ResQMine/commit/d34fd3a5fa9d26d98244abb0bb6fea8f7e94971f) for our Smart India Hackathon prototype. It simulates four mine zones and shows which sensor readings triggered each alert.
 
-**[<img src="./assets/motion/beacon.svg" width="20" height="20" align="center" alt="" /> ResQ RoadSOS](https://github.com/AmitKumarPrasad1846/ResQ_RoadSoS_IITM)** · Emergency response  
+**[<img src="./assets/motion/beacon.svg" width="20" height="20" align="middle" alt="" /> ResQ RoadSOS](https://github.com/AmitKumarPrasad1846/ResQ_RoadSoS_IITM)** · Emergency response  
 As dashboard and backend lead, I worked on a system that combines mobile SOS requests with ESP32 crash alerts. My [20 merged pull requests](https://github.com/AmitKumarPrasad1846/ResQ_RoadSoS_IITM/pulls?q=is%3Apr+is%3Amerged+author%3Achandrashekharahirwar) include changes to navigation, login links and page layouts.
 
 ## Skills
 
-**Languages** · C, C++, Python, JavaScript  
-**Web** · React, Node.js, Express, MongoDB, Socket.IO  
-**Embedded systems** · Arduino, ESP32, ESP8266, MQTT
+<img src="./assets/motion/code.svg" width="20" height="20" align="middle" alt="" />&nbsp; **Languages** · C, C++, Python, JavaScript  
+<img src="./assets/motion/browser.svg" width="20" height="20" align="middle" alt="" />&nbsp; **Web** · React, Node.js, Express, MongoDB, Socket.IO  
+<img src="./assets/motion/chip.svg" width="20" height="20" align="middle" alt="" />&nbsp; **Embedded systems** · Arduino, ESP32, ESP8266, MQTT
 
-I’m studying data structures and algorithms in Python and C/C++ while learning more about embedded systems, Git and GitHub.
+**Currently learning** &nbsp;<img src="./assets/motion/learning.svg" width="278" align="middle" alt="Data structures and algorithms, Python, C/C++, embedded systems, Git and GitHub" />
 
 ## Highlights
 
-- **Best Technical Execution, AI Manthan 2026** · Our team won for Smart Home Automation at IPS Academy.
-- **Marketing Intern at Zeravia** · 2026, in collaboration with Mood Indigo, IIT Bombay.
+<img src="./assets/motion/award.svg" width="20" height="20" align="middle" alt="" />&nbsp; **Best Technical Execution, AI Manthan 2026** · Our team won for Smart Home Automation at IPS Academy.
+
+<img src="./assets/motion/work.svg" width="20" height="20" align="middle" alt="" />&nbsp; **Marketing Intern at Zeravia** · 2026, in collaboration with Mood Indigo, IIT Bombay.
 
 <details>
-<summary>Hackathons and workshops</summary>
+<summary><img src="./assets/motion/events.svg" width="18" height="18" align="middle" alt="" />&nbsp; Hackathons and workshops</summary>
 
 My team, ZenithByte, was selected for **SPARK HACK 2026** at Sanskriti University. I also participated in Open Source Connect’s **OSC AI Build 1.0**.
 
@@ -43,7 +51,7 @@ My team, ZenithByte, was selected for **SPARK HACK 2026** at Sanskriti Universit
 </details>
 
 <details>
-<summary>GitHub activity</summary>
+<summary><img src="./assets/motion/activity.svg" width="18" height="18" align="middle" alt="" />&nbsp; GitHub activity</summary>
 
 <picture>
   <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/chandrashekharahirwar/chandrashekharahirwar/output/activity-mobile.svg" />

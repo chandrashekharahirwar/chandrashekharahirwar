@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+  <title>Browser loading a page</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .load { transform-origin:5px 12px;animation:load 5s ease-in-out -3.6s infinite }
+      .wait { animation-delay:-3.3s }
+      @keyframes load { 0%,42%,100%{transform:scaleX(1)} 12%{transform:scaleX(.14)} }
+    }
+  </style>
+  <g fill="none" stroke="#347ada" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="2" y="3.5" width="20" height="17" rx="3"/>
+    <path d="M2 8.5h20M5.3 6h.1M8.5 6h.1" stroke-width="1.6"/>
+    <path class="load" d="M6 12.6h12"/><path class="load wait" d="M6 16.4h6"/>
+  </g>
+</svg>

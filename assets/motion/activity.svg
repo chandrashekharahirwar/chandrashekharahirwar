@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+  <title>GitHub activity</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .bar{animation:shift 3.9s ease-in-out infinite;transform-origin:0 20px}
+      @keyframes shift{0%,68%,100%{transform:scaleY(1)} 32%{transform:scaleY(.32)}}
+    }
+  </style>
+  <g fill="none" stroke="#347ada" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <g stroke-width="3.2">
+      <path class="bar" d="M4.5 20v-7" style="animation-delay:-2.7s"/>
+      <path class="bar" d="M9.5 20V6" style="animation-delay:-2.1s"/>
+      <path class="bar" d="M14.5 20V10" style="animation-delay:-1.5s"/>
+      <path class="bar" d="M19.5 20V3.5" style="animation-delay:-.9s"/>
+    </g>
+  </g>
+</svg>

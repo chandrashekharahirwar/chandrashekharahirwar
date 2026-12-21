@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+  <title>Hackathons and workshops</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .flag{animation:wave 5s ease-in-out infinite;transform-origin:4px 6px}
+      @keyframes wave{0%,65%,100%{transform:skewY(0)} 29%{transform:skewY(-8deg)}}
+    }
+  </style>
+  <g fill="none" stroke="#0d9987" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M4 3v18"/>
+    <path class="flag" d="M4 5c6-5 9 4 16 0v10c-7 4-10-5-16 0Z" fill="#0d9987" fill-opacity=".15"/>
+  </g>
+</svg>

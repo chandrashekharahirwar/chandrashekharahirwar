@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+  <title>Marketing experience</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .sound {animation:spread 6s ease-in-out -4s infinite}
+      @keyframes spread {0%,44%,100%{opacity:.5;transform:translateX(-1.7px)} 23%{opacity:1;transform:translateX(.3px)}}
+    }
+  </style>
+  <g fill="none" stroke="#347ada" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M2 8.3h6l8 -5v14.4l-8 -5H2Z M8 8.3v4.4 M4.2 12.7l2 7.6h3.4L8 12.7"/>
+    <path class="sound" d="M20 6l1-1 M20 10.5h2 M20 15l1 1"/>
+  </g>
+</svg>

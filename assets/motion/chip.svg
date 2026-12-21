@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+  <title>Embedded processor</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .core { transform-origin:12px 12px;animation:core 5s ease-in-out -2.2s infinite }
+      @keyframes core { 0%,50%,100%{transform:scale(.95);opacity:1} 20%{transform:scale(.45);opacity:.45} }
+    }
+  </style>
+  <g fill="none" stroke="#188db8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="5" y="5" width="14" height="14" rx="2.5"/>
+    <path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/>
+    <rect class="core" x="9" y="9" width="6" height="6" rx="1" fill="#188db8"/>
+  </g>
+</svg>

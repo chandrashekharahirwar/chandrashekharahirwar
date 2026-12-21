@@ -1,6 +1,12 @@
 # Profile maintenance
 
-GitHub displays [README.md](README.md) from the main branch. The profile uses Markdown and three small [animated SVGs](assets/motion). The waveform and project icons stay still when the reader prefers reduced motion. They illustrate the projects and do not display live data. Visitors can expand the event history and GitHub activity separately. The earlier illustrations in [assets](assets) are kept for reference and are not loaded by the profile.
+GitHub displays [README.md](README.md) from the main branch. The [profile animations](assets/motion) use self-contained SVGs. The diagram illustrates ResQMine’s simulated data flow. The compact version is selected on narrower screens. Visitors can expand the event history and GitHub activity separately. The earlier illustrations in [assets](assets) are kept for reference and are not loaded by the profile.
+
+## Edit the animations
+
+The waveform, project and skill icons, learning line, highlights and section icons animate with CSS. Each has a static view for readers who prefer reduced motion. The diagrams in [flow.svg](assets/motion/flow.svg) and [flow-mobile.svg](assets/motion/flow-mobile.svg) share a 4.8-second cycle. Keep both in sync when editing.
+
+[learning.svg](assets/motion/learning.svg) cycles through four topics. When updating a topic, match its character count to the steps in its animation, allow 9 units per character for the clip width and cursor travel, and update the accessible text in the README.
 
 ## Refresh activity
 
