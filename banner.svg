@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="300" viewBox="0 0 1120 300" role="img" aria-labelledby="title desc">
+  <title id="title">Chandrashekhar Ahirwar — Code. Connect. Create.</title>
+  <desc id="desc">A futuristic neon cyan and violet animated circuit board with the developer's name.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#090e1b"/><stop offset=".58" stop-color="#10152c"/><stop offset="1" stop-color="#201337"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#39e7f5"/><stop offset=".5" stop-color="#8076fc"/><stop offset="1" stop-color="#f65bcd"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#7598dc" stroke-width=".6" opacity=".18"/>
+    </pattern>
+    <radialGradient id="halo">
+      <stop stop-color="#2e97c3" stop-opacity=".22"/><stop offset="1" stop-color="#121d34" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-70%" y="-70%" width="240%" height="240%">
+      <feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="clip"><rect x="1" y="1" width="1118" height="298" rx="17"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1120" height="300" fill="url(#background)"/>
+    <rect width="1120" height="300" fill="url(#grid)"/>
+    <ellipse cx="540" cy="150" rx="580" ry="220" fill="url(#halo)"/>
+    <g fill="none" stroke="#37dff3" stroke-width="1.5" opacity=".48">
+      <path d="M0 58H118l35 35h88M0 103h62l43 43h41M0 233h121l26-26h52M42 300v-31l38-38"/>
+      <path d="M1120 57H998l-35 35h-88M1120 105h-64l-43 43h-39M1120 233H991l-26-26h-44M1079 300v-30l-38-38" stroke="#ec73d8"/>
+    </g>
+    <g fill="#48e4ef" filter="url(#glow)">
+      <circle r="3.5"><animateMotion dur="5s" repeatCount="indefinite" path="M0 58H118l35 35h88"/></circle>
+      <circle r="3"><animateMotion dur="6s" begin="1s" repeatCount="indefinite" path="M0 233h121l26-26h52"/></circle>
+      <circle r="3.5" fill="#f277d7"><animateMotion dur="5.5s" repeatCount="indefinite" path="M1120 57H998l-35 35h-88"/></circle>
+      <circle r="3" fill="#f277d7"><animateMotion dur="6.5s" begin="2s" repeatCount="indefinite" path="M1120 233H991l-26-26h-44"/></circle>
+    </g>
+    <g font-family="monospace">
+      <text x="37" y="37" font-size="12" fill="#7be7ef" letter-spacing="2">DEVELOPER / INDIA</text>
+      <text x="1082" y="37" font-size="12" text-anchor="end" fill="#c5a8f7" letter-spacing="2">B.TECH CSE / 2025–29</text>
+      <text x="560" y="93" text-anchor="middle" font-size="14" fill="#6cf1fa" letter-spacing="4">CODE · CONNECT · CREATE</text>
+      <text x="560" y="150" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-variant="normal" font-weight="bold" font-size="48" fill="#f3f6ff">Chandrashekhar Ahirwar</text>
+      <rect x="382" y="171" width="356" height="2.5" rx="1.25" fill="url(#edge)" filter="url(#glow)">
+        <animate attributeName="opacity" values=".45;1;.45" dur="3.5s" repeatCount="indefinite"/>
+      </rect>
+      <text x="560" y="205" text-anchor="middle" font-size="17" fill="#c4d3f3" letter-spacing=".7">IoT  /  Embedded Systems  /  Full-Stack Development</text>
+      <text x="560" y="250" text-anchor="middle" font-size="13" fill="#a7f4e0" letter-spacing="1.5">BUILDING FOR THE REAL WORLD<tspan fill="#63e7da"> ▋<animate attributeName="opacity" values="1;1;0;0;1" dur="1.3s" repeatCount="indefinite"/></tspan></text>
+      <text x="37" y="274" font-size="11" fill="#91a3ce">SYSTEM ONLINE</text>
+      <circle cx="132" cy="270" r="3.5" fill="#63e7da"><animate attributeName="opacity" values="1;.35;1" dur="2s" repeatCount="indefinite"/></circle>
+      <text x="1082" y="274" text-anchor="end" font-size="11" fill="#b6a1dc">@chandrashekharahirwar</text>
+    </g>
+    <rect x="0" y="0" width="1120" height="3" fill="url(#edge)"/>
+    <rect x="0" y="297" width="1120" height="3" fill="url(#edge)"/>
+  </g>
+  <rect x="1" y="1" width="1118" height="298" rx="17" fill="none" stroke="#69a3d3" stroke-opacity=".5"/>
+</svg>
