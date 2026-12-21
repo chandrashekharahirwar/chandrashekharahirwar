@@ -29,11 +29,6 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Draw the activity skyline from the GitHub contribution calendar
-        run: node .github/scripts/activity.mjs
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
       - name: Generate light and dark contribution snakes
         uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
         with:
@@ -41,6 +36,11 @@ jobs:
           outputs: |
             dist/github-snake.svg?palette=github&color_snake=#cf1663&color_dots=#ebedf0,#8ce9ee,#269fca,#5854ba,#472676
             dist/github-snake-dark.svg?palette=github-dark&color_snake=#ff82aa&color_dots=#1a2035,#26467a,#7059cb,#27b6d5,#67ffef
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Animate the contribution skyline and support reduced motion
+        run: node .github/scripts/activity.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 

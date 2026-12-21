@@ -1,5 +1,5 @@
 // The only input is GitHub's calendar and public, non-fork repository metadata.
-import { mkdir, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
 
 const query = `query Calendar($login: String!) {
   user(login:$login) {
@@ -71,10 +71,22 @@ function render({ contributionsCollection: collection, repositories }, compact =
   <title>GitHub activity from ${month(days[0].date)} to ${month(days.at(-1).date)}</title>
   <desc>${totalContributions} contributions on ${active.length} days. Current streak ${streak} ${streak===1?"day":"days"}. Best streak in this period ${best} ${best===1?"day":"days"}. Taller buildings represent more contributions per day on a logarithmic scale.</desc>
   <defs>
-    <linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#081a30"/><stop offset=".55" stop-color="#0f1330"/><stop offset="1" stop-color="#231433"/></linearGradient>
+    <linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#081a30"/><stop offset=".55" stop-color="#0b1d35"/><stop offset="1" stop-color="#0e2e3b"/></linearGradient>
     <g id="tile"><path d="M0 0h16l-8 7H-8Z" fill="#253255" stroke="#35466c" stroke-width=".7"/></g>
   </defs>
-  <style>text{font-family:Arial,Helvetica,sans-serif}.pulse{animation:blink 3s ease-in-out infinite}@keyframes blink{50%{opacity:.26}}@media(prefers-reduced-motion:reduce){.pulse{animation:none}}</style>
+  <style>
+    text{font-family:Arial,Helvetica,sans-serif}
+    @media (prefers-reduced-motion:no-preference) {
+      .pulse{animation:blink 3s ease-in-out infinite}
+      @keyframes blink{50%{opacity:.26}}
+      .rise{animation:build .85s cubic-bezier(.19,.7,.31,1) var(--start) both; transform-origin:0 7px}
+      @keyframes build{from{transform:scaleY(.04)}to{transform:scaleY(1)}}
+      .windows{animation:lights 6s ease-in-out var(--start) infinite}
+      @keyframes lights{0%,35%,100%{opacity:.54}17%{opacity:1}}
+      .ground{animation:scan 9s ease-in-out infinite}
+      @keyframes scan{0%,65%,100%{opacity:.78}36%{opacity:1}}
+    }
+  </style>
   <rect width="${width}" height="${height}" rx="23" fill="url(#bg)"/>
   <path d="M${compact?"28 398h564":"38 338h1004"}" stroke="#3e3a62"/>`];
   metrics.forEach(([n,title],i) => {
@@ -94,7 +106,7 @@ function render({ contributionsCollection: collection, repositories }, compact =
       const x = Math.round(106+i*step-9*day);
       const y = 209+day*9;
       const n = d.contributionCount;
-      if(!n) { svg.push(`<use href="#tile" x="${x}" y="${y}"/>`); return; }
+      if(!n) { svg.push(`<use class="ground" style="animation-delay:-${((weeks.length-i)*.13).toFixed(2)}s" href="#tile" x="${x}" y="${y}"/>`); return; }
       const strength = Math.log1p(n)/Math.log1p(max);
       const h = Math.round(9 + strength*78);
       const [roof,front,side] = strength>.8 ? ['#ffe19d','#ff7867','#be3958']
@@ -102,11 +114,12 @@ function render({ contributionsCollection: collection, repositories }, compact =
         : strength>.32 ? ['#baa5ff','#8060eb','#4635a7']
         : ['#76fff2','#1bbcc8','#13547f'];
       svg.push(`<g transform="translate(${x} ${y})"><title>${d.date} · ${n}</title>
+        <g class="rise" style="--start:${(i*.036+day*.04).toFixed(2)}s">
         <path d="M-8 7H8v-${h}H-8Z" fill="${front}"/><path d="M8 7l8-7v-${h}l-8 7Z" fill="${side}"/>
         <path d="M0 -${h}h16l-8 7H-8Z" fill="${roof}"/>`);
-      if(h>26) svg.push(`<path d="M-5 2v-${h-10}m5 0v${h-10}m5 0v-${h-10}" stroke="${roof}" stroke-width="1.8" stroke-dasharray="2 4" opacity=".65"/>`);
+      if(h>26) svg.push(`<path class="windows" d="M-5 2v-${h-10}m5 0v${h-10}m5 0v-${h-10}" stroke="${roof}" stroke-width="1.8" stroke-dasharray="2 4" opacity=".65"/>`);
       if(strength>.67) svg.push(`<circle class="pulse" cx="4" cy="-${h+5}" r="2.6" fill="#fff1b0" style="animation-delay:-${i%5*.6}s"/>`);
-      svg.push('</g>');
+      svg.push('</g></g>');
     });
   }
   if(compact) svg.push('</g>',
@@ -126,3 +139,13 @@ const profile = await fetchProfile();
 await mkdir('dist', { recursive:true });
 await writeFile('dist/activity.svg',render(profile));
 await writeFile('dist/activity-mobile.svg',render(profile,true));
+
+// Keep the public contribution grid readable without motion. Apply this only
+// to the two SVG files created by the previous step in the same build.
+for (const name of ['github-snake.svg','github-snake-dark.svg']) {
+  const path = 'dist/' + name;
+  const snake = await readFile(path, 'utf8');
+  if (!snake.includes('</style>')) throw new Error('Missing snake stylesheet');
+  const reduced = '@media(prefers-reduced-motion:reduce){*{animation:none!important}.s,.u{display:none}}';
+  if (!snake.includes(reduced)) await writeFile(path, snake.replace('</style>', reduced+'</style>'));
+}
