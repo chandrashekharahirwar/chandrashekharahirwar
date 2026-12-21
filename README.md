@@ -1,4 +1,4 @@
-# Chandrashekhar Ahirwar&nbsp;&nbsp;<img src="./assets/motion/signal.svg" width="78" height="26" alt="" />
+# Chandrashekhar Ahirwar&nbsp;&nbsp;<picture><img src="./assets/motion/signal.svg" width="78" height="26" alt="" /></picture>
 
 B.Tech CSE · LNCT Group of Colleges · 2025–2029 · [LinkedIn](https://www.linkedin.com/in/chandrashekhar-ahirwar-489b86385/)
 
@@ -21,20 +21,20 @@ As dashboard and backend lead, I worked on a system that combines mobile SOS req
 
 ## Skills
 
-<img src="./assets/motion/code.svg" width="20" height="20" align="middle" alt="" />&nbsp; **Languages** · C, C++, Python, JavaScript  
-<img src="./assets/motion/browser.svg" width="20" height="20" align="middle" alt="" />&nbsp; **Web** · React, Node.js, Express, MongoDB, Socket.IO  
-<img src="./assets/motion/chip.svg" width="20" height="20" align="middle" alt="" />&nbsp; **Embedded systems** · Arduino, ESP32, ESP8266, MQTT
+<picture><img src="./assets/motion/code.svg" width="20" height="20" align="middle" alt="" /></picture>&nbsp; **Languages** · C, C++, Python, JavaScript  
+<picture><img src="./assets/motion/browser.svg" width="20" height="20" align="middle" alt="" /></picture>&nbsp; **Web** · React, Node.js, Express, MongoDB, Socket.IO  
+<picture><img src="./assets/motion/chip.svg" width="20" height="20" align="middle" alt="" /></picture>&nbsp; **Embedded systems** · Arduino, ESP32, ESP8266, MQTT
 
-**Currently learning** &nbsp;<img src="./assets/motion/learning.svg" width="278" align="middle" alt="Data structures and algorithms, Python, C/C++, embedded systems, Git and GitHub" />
+**Currently learning** &nbsp;<picture><img src="./assets/motion/learning.svg" width="278" align="middle" alt="Data structures and algorithms, Python, C/C++, embedded systems, Git and GitHub" /></picture>
 
 ## Highlights
 
-<img src="./assets/motion/award.svg" width="20" height="20" align="middle" alt="" />&nbsp; **Best Technical Execution, AI Manthan 2026** · Our team won for Smart Home Automation at IPS Academy.
+<picture><img src="./assets/motion/award.svg" width="20" height="20" align="middle" alt="" /></picture>&nbsp; **Best Technical Execution, AI Manthan 2026** · Our team won for Smart Home Automation at IPS Academy.
 
-<img src="./assets/motion/work.svg" width="20" height="20" align="middle" alt="" />&nbsp; **Marketing Intern at Zeravia** · 2026, in collaboration with Mood Indigo, IIT Bombay.
+<picture><img src="./assets/motion/work.svg" width="20" height="20" align="middle" alt="" /></picture>&nbsp; **Marketing Intern at Zeravia** · 2026, in collaboration with Mood Indigo, IIT Bombay.
 
 <details>
-<summary><img src="./assets/motion/events.svg" width="18" height="18" align="middle" alt="" />&nbsp; Hackathons and workshops</summary>
+<summary><picture><img src="./assets/motion/events.svg" width="18" height="18" align="middle" alt="" /></picture>&nbsp; Hackathons and workshops</summary>
 
 My team, ZenithByte, was selected for **SPARK HACK 2026** at Sanskriti University. I also participated in Open Source Connect’s **OSC AI Build 1.0**.
 
@@ -51,7 +51,7 @@ My team, ZenithByte, was selected for **SPARK HACK 2026** at Sanskriti Universit
 </details>
 
 <details>
-<summary><img src="./assets/motion/activity.svg" width="18" height="18" align="middle" alt="" />&nbsp; GitHub activity</summary>
+<summary><picture><img src="./assets/motion/activity.svg" width="18" height="18" align="middle" alt="" /></picture>&nbsp; GitHub activity</summary>
 
 <picture>
   <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/chandrashekharahirwar/chandrashekharahirwar/output/activity-mobile.svg" />
