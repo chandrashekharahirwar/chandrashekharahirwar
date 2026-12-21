@@ -1,10 +1,15 @@
 # Profile maintenance
 
-GitHub displays [README.md](README.md) from the main branch. The [profile animations](assets/motion) use self-contained SVGs. The diagram illustrates ResQMine’s simulated data flow. The compact version is selected on narrower screens. Visitors can expand the event history and GitHub activity separately. The earlier illustrations in [assets](assets) are kept for reference and are not loaded by the profile.
+GitHub displays [README.md](README.md) from the main branch. Its [animations](assets/motion) are self-contained SVGs. Projects, skills and contact links work without JavaScript. The diagrams illustrate a prototype and a sample emergency route. Neither shows live dispatch information.
 
 ## Edit the animations
 
-The waveform, project and skill icons, learning line, highlights and section icons animate with CSS. Each has a static view for readers who prefer reduced motion. The diagrams in [flow.svg](assets/motion/flow.svg) and [flow-mobile.svg](assets/motion/flow-mobile.svg) share a 4.8-second cycle. Keep both in sync when editing.
+The intro, ResQMine diagram, RoadSOS route and skills strip have compact variants for screens up to 620 px. Update both files in each pair. The CSS in each SVG respects the reader’s reduced motion preference. The main skills list is available even when the scrolling strip is paused.
+
+- The intro uses vector lettering. The accent colour and orbit speed live in the SVG's gradients and style block.
+- The ResQMine diagram shows the sensor, MQTT and dashboard sequence over 4.8 seconds. Its [sample alert](assets/zone-2.svg) illustrates the project's [scoring rules](https://github.com/chandrashekharahirwar/ResQMine/blob/main/backend/src/services/riskEngine.js).
+- The RoadSOS map uses a nine-second loop. Keep the ambulance positions and the road path in sync.
+- The skills strip repeats a group twice for a continuous loop. Update the CSS travel distance when changing the group's width.
 
 [learning.svg](assets/motion/learning.svg) cycles through four topics. When updating a topic, match its character count to the steps in its animation, allow 9 units per character for the clip width and cursor travel, and update the accessible text in the README.
 
@@ -14,8 +19,8 @@ The waveform, project and skill icons, learning line, highlights and section ico
 
 The workflow uses the built-in GitHub token with `contents: write` to publish four generated SVGs to [output](https://github.com/chandrashekharahirwar/chandrashekharahirwar/tree/output). That branch is reserved for generated files. If a build fails before publication, the previous images remain available. GitHub may cache the rendered profile.
 
-- [activity.mjs](.github/scripts/activity.mjs) draws desktop and mobile skylines from GitHub's contribution calendar. Each block represents one day. A taller building means more contributions on a logarithmic scale. The current streak can end yesterday until the first contribution today. Best streak and totals cover the period shown.
+- [activity.mjs](.github/scripts/activity.mjs) draws animated desktop and mobile skylines from GitHub's contribution calendar. Each block represents one day. A taller building means more contributions on a logarithmic scale. The current streak can end yesterday until the first contribution today. Best streak and totals cover the period shown.
 - Top languages are ranked by bytes across up to 100 recently updated public, non-fork repositories owned by the profile, using up to 10 languages per repository. This measures repository contents, not skill level.
-- [Platane/snk](https://github.com/Platane/snk) creates the two contribution snakes. [GitHub Pages Action](https://github.com/crazy-max/ghaction-github-pages) publishes the files. No separate Pages site or personal token is required.
+- [Platane/snk](https://github.com/Platane/snk) creates the two contribution snakes before the renderer adds reduced motion support. [GitHub Pages Action](https://github.com/crazy-max/ghaction-github-pages) publishes the files. No separate Pages site or personal token is required.
 
 Update the project descriptions, experience, event list and RoadSOS pull request count in README.md when they change.

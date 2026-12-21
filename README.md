@@ -1,8 +1,13 @@
-# Chandrashekhar Ahirwar&nbsp;&nbsp;<picture><img src="./assets/motion/signal.svg" width="78" height="26" alt="" /></picture>
+<picture>
+  <source media="(max-width: 620px)" srcset="./assets/motion/intro-mobile.svg" />
+  <img src="./assets/motion/intro.svg" width="100%" alt="Chandrashekhar Ahirwar · IoT, embedded systems and web development" />
+</picture>
 
 B.Tech CSE · LNCT Group of Colleges · 2025–2029 · [LinkedIn](https://www.linkedin.com/in/chandrashekhar-ahirwar-489b86385/)
 
 I build dashboards that explain what triggered an alert, whether it came from a mine sensor or a vehicle crash detector.
+
+## Selected projects&nbsp; <picture><img src="./assets/motion/signal.svg" width="78" height="26" alt="" /></picture>
 
 <a href="https://github.com/chandrashekharahirwar/ResQMine">
   <picture>
@@ -11,15 +16,34 @@ I build dashboards that explain what triggered an alert, whether it came from a 
   </picture>
 </a>
 
-## Selected projects
-
 **[<img src="./assets/motion/sensor.svg" width="20" height="20" align="middle" alt="" /> ResQMine](https://github.com/chandrashekharahirwar/ResQMine)** · Mine safety  
 I [contributed to the system architecture](https://github.com/chandrashekharahirwar/ResQMine/commit/d34fd3a5fa9d26d98244abb0bb6fea8f7e94971f) for our Smart India Hackathon prototype. It simulates four mine zones and shows which sensor readings triggered each alert.
+
+<details>
+<summary>See how Zone 2 reaches a critical risk score</summary>
+
+<picture><img src="./assets/zone-2.svg" width="100%" alt="Zone 2 simulation. Gas adds 0.3, vibration adds 0.3 and temperature adds 0.2 for a critical score of 0.8." /></picture>
+
+The [simulator](https://github.com/chandrashekharahirwar/ResQMine/blob/main/simulation/simulator.js) sends readings over MQTT. The [risk engine](https://github.com/chandrashekharahirwar/ResQMine/blob/main/backend/src/services/riskEngine.js) combines the readings into a risk score that the dashboard displays.
+
+</details>
+
+<a href="https://github.com/AmitKumarPrasad1846/ResQ_RoadSoS_IITM">
+<picture>
+  <source media="(max-width: 620px)" srcset="./assets/motion/route-mobile.svg" />
+  <img src="./assets/motion/route.svg" width="100%" alt="Illustration of an ambulance travelling to an SOS location. Open ResQ RoadSOS." />
+</picture>
+</a>
 
 **[<img src="./assets/motion/beacon.svg" width="20" height="20" align="middle" alt="" /> ResQ RoadSOS](https://github.com/AmitKumarPrasad1846/ResQ_RoadSoS_IITM)** · Emergency response  
 As dashboard and backend lead, I worked on a system that combines mobile SOS requests with ESP32 crash alerts. My [20 merged pull requests](https://github.com/AmitKumarPrasad1846/ResQ_RoadSoS_IITM/pulls?q=is%3Apr+is%3Amerged+author%3Achandrashekharahirwar) include changes to navigation, login links and page layouts.
 
 ## Skills
+
+<picture>
+  <source media="(max-width: 620px)" srcset="./assets/motion/stack-mobile.svg" />
+  <img src="./assets/motion/stack.svg" width="100%" alt="" />
+</picture>
 
 <picture><img src="./assets/motion/code.svg" width="20" height="20" align="middle" alt="" /></picture>&nbsp; **Languages** · C, C++, Python, JavaScript  
 <picture><img src="./assets/motion/browser.svg" width="20" height="20" align="middle" alt="" /></picture>&nbsp; **Web** · React, Node.js, Express, MongoDB, Socket.IO  
@@ -50,17 +74,16 @@ My team, ZenithByte, was selected for **SPARK HACK 2026** at Sanskriti Universit
 
 </details>
 
-<details>
-<summary><picture><img src="./assets/motion/activity.svg" width="18" height="18" align="middle" alt="" /></picture>&nbsp; GitHub activity</summary>
+## GitHub activity&nbsp; <picture><img src="./assets/motion/activity.svg" width="24" height="24" align="middle" alt="" /></picture>
 
 <picture>
-  <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/chandrashekharahirwar/chandrashekharahirwar/output/activity-mobile.svg" />
-  <img src="https://raw.githubusercontent.com/chandrashekharahirwar/chandrashekharahirwar/output/activity.svg" width="100%" alt="My GitHub activity over the past year. Each block is a day and taller buildings represent more contributions. Includes streaks, commits, pull requests and languages." />
+  <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/chandrashekharahirwar/chandrashekharahirwar/output/activity-mobile.svg?v=2" />
+  <img src="https://raw.githubusercontent.com/chandrashekharahirwar/chandrashekharahirwar/output/activity.svg?v=2" width="100%" alt="My GitHub activity over the past year. Each block is a day and taller buildings represent more contributions. Includes streaks, commits, pull requests and languages." />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chandrashekharahirwar/chandrashekharahirwar/output/github-snake-dark.svg" />
-  <img alt="A snake follows my GitHub contributions" src="https://raw.githubusercontent.com/chandrashekharahirwar/chandrashekharahirwar/output/github-snake.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chandrashekharahirwar/chandrashekharahirwar/output/github-snake-dark.svg?v=2" />
+  <img alt="A snake follows my GitHub contributions" src="https://raw.githubusercontent.com/chandrashekharahirwar/chandrashekharahirwar/output/github-snake.svg?v=2" width="100%" />
 </picture>
 
-</details>
+<a href="https://www.linkedin.com/in/chandrashekhar-ahirwar-489b86385/"><img src="./assets/motion/outro.svg" alt="Connect with Chandrashekhar on LinkedIn" width="100%" /></a>
