@@ -46,7 +46,7 @@ const label = (x,y,s,size,color,anchor='start',weight=500) =>
   `<text x="${x}" y="${y}" text-anchor="${anchor}" font-size="${size}" fill="${color}" font-weight="${weight}">${escape(s)}</text>`;
 const month = iso => new Date(iso).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'});
 
-function render({ contributionsCollection: collection, repositories }) {
+function render({ contributionsCollection: collection, repositories }, compact = false) {
   const { weeks, totalContributions } = collection.contributionCalendar;
   const days = weeks.flatMap(w => w.contributionDays);
   if (!days.length) throw new Error('Missing calendar');
@@ -65,23 +65,27 @@ function render({ contributionsCollection: collection, repositories }) {
   const top = Array.from(bytes).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([n])=>n).join('  /  ');
   const metrics = [[totalContributions,'Contributions'],[active.length,'Active days'],[streak,'Current streak'],[best,'Best streak']];
   const colors = ['#77f7ea','#83c9ff','#cbabff','#ff9db0'];
-  const svg = [`<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="408" viewBox="0 0 1080 408" role="img">
+  const width = compact ? 620 : 1080;
+  const height = compact ? 504 : 408;
+  const svg = [`<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img">
   <title>GitHub activity from ${month(days[0].date)} to ${month(days.at(-1).date)}</title>
-  <desc>${totalContributions} contributions on ${active.length} days. Current streak ${streak} days. Best streak in this period ${best} days. Taller buildings represent more contributions per day on a logarithmic scale.</desc>
+  <desc>${totalContributions} contributions on ${active.length} days. Current streak ${streak} ${streak===1?"day":"days"}. Best streak in this period ${best} ${best===1?"day":"days"}. Taller buildings represent more contributions per day on a logarithmic scale.</desc>
   <defs>
     <linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#081a30"/><stop offset=".55" stop-color="#0f1330"/><stop offset="1" stop-color="#231433"/></linearGradient>
     <g id="tile"><path d="M0 0h16l-8 7H-8Z" fill="#253255" stroke="#35466c" stroke-width=".7"/></g>
   </defs>
   <style>text{font-family:Arial,Helvetica,sans-serif}.pulse{animation:blink 3s ease-in-out infinite}@keyframes blink{50%{opacity:.26}}@media(prefers-reduced-motion:reduce){.pulse{animation:none}}</style>
-  <rect width="1080" height="408" rx="23" fill="url(#bg)"/>
-  <path d="M38 338h1004" stroke="#3e3a62"/>`];
+  <rect width="${width}" height="${height}" rx="23" fill="url(#bg)"/>
+  <path d="M${compact?"28 398h564":"38 338h1004"}" stroke="#3e3a62"/>`];
   metrics.forEach(([n,title],i) => {
-    const x = 135+270*i;
-    svg.push(label(x,58, n+(i>1 ? (n===1?' day':' days') : ''),43,colors[i],'middle',700),
-             label(x,91,title,23,'#e2e6ff','middle'));
-    if(i) svg.push(`<path d="M${x-135} 28v64" stroke="#394164"/>`);
+    const x = compact ? 155+310*(i%2) : 135+270*i;
+    const y = compact && i>1 ? 103 : 0;
+    svg.push(label(x,58+y, n+(i>1 ? (n===1?' day':' days') : ''),43,colors[i],'middle',700),
+             label(x,91+y,title,23,'#e2e6ff','middle'));
+    if(compact ? i%2 : i) svg.push(`<path d="M${x-(compact?155:135)} ${y+28}v64" stroke="#394164"/>`);
   });
   // A week runs from the rear of the city toward the viewer. Draw back to front.
+  if(compact) svg.push('<g transform="translate(0 115) scale(.574 .84)">');
   const step = 924 / Math.max(weeks.length,1);
   for (let day=0; day<7; day++) {
     weeks.forEach((week,i) => {
@@ -105,7 +109,12 @@ function render({ contributionsCollection: collection, repositories }) {
       svg.push('</g>');
     });
   }
-  svg.push(label(38,313,month(days[0].date),19,'#b1c3e7'),
+  if(compact) svg.push('</g>',
+    label(27,377,month(days[0].date),20,'#b1c3e7'),
+    label(593,377,month(days.at(-1).date),20,'#b1c3e7','end'),
+    label(310,439,`${collection.totalCommitContributions} commits · ${collection.totalPullRequestContributions} pull requests`,25,'#eef4ff','middle'),
+    label(310,478,top ? 'Top languages · '+top : '',21,'#92e6f1','middle'),'</svg>');
+  else svg.push(label(38,313,month(days[0].date),19,'#b1c3e7'),
            label(540,313,'One block per day',19,'#b1c3e7','middle'),
            label(1042,313,month(days.at(-1).date),19,'#b1c3e7','end'),
            label(38,382,`${collection.totalCommitContributions} commits   ·   ${collection.totalPullRequestContributions} pull requests`,22,'#eef4ff'),
@@ -116,3 +125,4 @@ function render({ contributionsCollection: collection, repositories }) {
 const profile = await fetchProfile();
 await mkdir('dist', { recursive:true });
 await writeFile('dist/activity.svg',render(profile));
+await writeFile('dist/activity-mobile.svg',render(profile,true));
