@@ -14,13 +14,12 @@
 
 ## ⚡ About me
 
-I'm a Computer Science and Engineering undergraduate at **LNCT Group of Colleges**, exploring the intersection of connected devices, software and real-world problem solving.
+I'm Chandrashekhar, a **B.Tech Computer Science and Engineering** student at **LNCT Group of Colleges** (2025–2029). I like working on both ends of an IoT project, from the microcontroller that reads a sensor to the dashboard that shows what changed.
 
-- 🎓 B.Tech CSE · **2025–2029**
-- 🔌 Interested in IoT, microcontrollers, embedded systems and full-stack development.
-- 📡 Exploring sensor telemetry, MQTT communication, automation and real-time dashboards.
-- 🛠️ Building projects through hands-on experimentation and hackathons.
-- 🌱 Working to turn ideas into useful, reliable technology.
+🌱 **Currently learning** · Data structures and algorithms (DSA), Python, C/C++, Git & GitHub, and embedded systems.
+
+> 🏆 **Best Technical Execution · AI Manthan 2026**  
+> My team won this award for **Smart Home Automation** at IPS Academy, Institute of Engineering & Science, on 12 May 2026.
 
 ## 💻 Technical stack
 
@@ -43,14 +42,14 @@ I'm a Computer Science and Engineering undergraduate at **LNCT Group of Colleges
 
 </div>
 
-## 🚀 Featured project
+## 🚀 Featured projects
 
 ### [ResQMine](https://github.com/chandrashekharahirwar/ResQMine)
 
 ![Smart India Hackathon](https://img.shields.io/badge/Smart_India_Hackathon_2026-SIH26039-8B5CF6?style=flat-square)
 ![Status](https://img.shields.io/badge/Project-Hackathon_Prototype-16B8A6?style=flat-square)
 
-An underground mine safety and rescue-coordination prototype that brings IoT readings, explainable risk assessment and a live monitoring dashboard together.
+My first contribution to ResQMine was the [system architecture and project specifications](https://github.com/chandrashekharahirwar/ResQMine/commit/d34fd3a5fa9d26d98244abb0bb6fea8f7e94971f). The prototype simulates four underground mine zones and shows operators which sensor readings triggered each risk alert.
 
 | Component | What it does |
 | :--- | :--- |
@@ -63,6 +62,31 @@ An underground mine safety and rescue-coordination prototype that brings IoT rea
 
 [![Explore ResQMine](https://img.shields.io/badge/Explore-ResQMine-26D9E7?style=for-the-badge&logo=github&logoColor=10182C)](https://github.com/chandrashekharahirwar/ResQMine)
 [![Stars](https://img.shields.io/github/stars/chandrashekharahirwar/ResQMine?style=for-the-badge&color=8B5CF6&label=Stars)](https://github.com/chandrashekharahirwar/ResQMine/stargazers)
+
+### [ResQ RoadSOS](https://github.com/AmitKumarPrasad1846/ResQ_RoadSoS_IITM)
+
+As **Dashboard & Backend Lead**, I worked on a road emergency response project that connects a mobile SOS app and an ESP32 crash sensor to a web dashboard. My [20 merged pull requests](https://github.com/AmitKumarPrasad1846/ResQ_RoadSoS_IITM/pulls?q=is%3Apr+is%3Amerged+author%3Achandrashekharahirwar) include improvements to the website's navigation, page layouts and login links.
+
+## 🎓 Experience & events
+
+- **Marketing Intern · Zeravia** (2026) — in collaboration with Mood Indigo, IIT Bombay.
+- **SPARK HACK 2026** — Team ZenithByte was selected for the 24-hour hackathon at Sanskriti University.
+- **OSC AI Build 1.0** — Participated in Open Source Connect's AI build event.
+
+<details>
+<summary><strong>Hackathon participation & workshops</strong></summary>
+
+| Event | My involvement |
+| --- | --- |
+| [The DevForge](https://unstop.com/o/lfn0aR6) | Hackathon participant |
+| [Hack & Build](https://unstop.com/o/NbtKjYv) | Hackathon participant |
+| [HackSamarth 2026](https://unstop.com/o/QVp5eLx) | Hackathon participant |
+| [Avinya 2026 · Prakriti EcoInnovate Challenge](https://unstop.com/o/80dx2K7) | Challenge participant |
+| [Hactoberfest × BFIT Dehradun](https://unstop.com/o/nyxE29C) | Event participant |
+| [Git & GitHub · From Zero to Master](https://unstop.com/o/qaOtPB1) | Completed the Bug Busters Community workshop |
+| Generative AI | Completed the Bleep Education workshop in collaboration with E-Cell, IIT Bombay |
+
+</details>
 
 ## 📊 GitHub analytics
 
