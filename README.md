@@ -1,4 +1,4 @@
-# Chandrashekhar Ahirwar
+# Chandrashekhar Ahirwar&nbsp;&nbsp;<img src="./assets/motion/signal.svg" width="78" height="26" alt="" />
 
 B.Tech CSE · LNCT Group of Colleges · 2025–2029 · [LinkedIn](https://www.linkedin.com/in/chandrashekhar-ahirwar-489b86385/)
 
@@ -6,10 +6,10 @@ I build dashboards that help people understand alerts from connected devices, fr
 
 ## Selected projects
 
-**[ResQMine](https://github.com/chandrashekharahirwar/ResQMine)** · Mine safety  
+**[<img src="./assets/motion/sensor.svg" width="20" height="20" align="center" alt="" /> ResQMine](https://github.com/chandrashekharahirwar/ResQMine)** · Mine safety  
 I [contributed to the system architecture](https://github.com/chandrashekharahirwar/ResQMine/commit/d34fd3a5fa9d26d98244abb0bb6fea8f7e94971f) for our Smart India Hackathon prototype. It simulates four mine zones and shows which sensor readings triggered each alert.
 
-**[ResQ RoadSOS](https://github.com/AmitKumarPrasad1846/ResQ_RoadSoS_IITM)** · Emergency response  
+**[<img src="./assets/motion/beacon.svg" width="20" height="20" align="center" alt="" /> ResQ RoadSOS](https://github.com/AmitKumarPrasad1846/ResQ_RoadSoS_IITM)** · Emergency response  
 As dashboard and backend lead, I worked on a system that combines mobile SOS requests with ESP32 crash alerts. My [20 merged pull requests](https://github.com/AmitKumarPrasad1846/ResQ_RoadSoS_IITM/pulls?q=is%3Apr+is%3Amerged+author%3Achandrashekharahirwar) include changes to navigation, login links and page layouts.
 
 ## Skills

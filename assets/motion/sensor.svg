@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+  <title>Sensor transmitting</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .wave { animation: transmit 3.6s ease-in-out infinite }
+      .outer { animation-delay: .4s }
+      @keyframes transmit { 0%, 58%, 100% { opacity: .36 } 23% { opacity: 1 } }
+    }
+  </style>
+  <g fill="none" stroke="#0d9987" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path class="wave outer" d="M5 3.4a9.8 9.8 0 0 0 0 13.7 M19 3.4a9.8 9.8 0 0 1 0 13.7"/>
+    <path class="wave" d="M8 6.3a5.6 5.6 0 0 0 0 7.9 M16 6.3a5.6 5.6 0 0 1 0 7.9"/>
+    <path d="M8.4 21 12 11l3.6 10 M10 18h4"/>
+    <circle cx="12" cy="10.2" r="1.25" fill="#0d9987"/>
+  </g>
+</svg>

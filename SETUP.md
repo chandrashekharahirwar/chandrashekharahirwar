@@ -1,6 +1,6 @@
 # Profile maintenance
 
-GitHub displays [README.md](README.md) from the main branch. The profile uses native Markdown. Visitors can expand the event history and GitHub activity separately. The earlier illustrations in [assets](assets) are kept for reference and are not loaded by the profile.
+GitHub displays [README.md](README.md) from the main branch. The profile uses Markdown and three small [animated SVGs](assets/motion). The waveform and project icons stay still when the reader prefers reduced motion. They illustrate the projects and do not display live data. Visitors can expand the event history and GitHub activity separately. The earlier illustrations in [assets](assets) are kept for reference and are not loaded by the profile.
 
 ## Refresh activity
 

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="28" viewBox="0 0 84 28">
+  <title>Signal waveform</title>
+  <defs>
+    <linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="0" x2="84" y1="0" y2="0">
+      <stop stop-color="#3277df"/>
+      <stop offset="1" stop-color="#119f91"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      path { transform-origin: 0 14px; animation: sample 3.2s ease-in-out infinite; }
+      @keyframes sample {
+        0%, 100% { transform: scaleY(.58) }
+        22% { transform: scaleY(1) }
+        50% { transform: scaleY(.32) }
+        74% { transform: scaleY(.78) }
+      }
+    }
+  </style>
+  <g stroke="url(#ink)" stroke-width="3" stroke-linecap="round">
+    <path d="M4 12v4" style="animation-delay:-3s"/>
+    <path d="M10 10v8" style="animation-delay:-2.8s"/>
+    <path d="M16 7v14" style="animation-delay:-2.6s"/>
+    <path d="M22 3v22" style="animation-delay:-2.4s"/>
+    <path d="M28 6v16" style="animation-delay:-2.2s"/>
+    <path d="M34 10v8" style="animation-delay:-2s"/>
+    <path d="M40 7v14" style="animation-delay:-1.8s"/>
+    <path d="M46 2v24" style="animation-delay:-1.6s"/>
+    <path d="M52 5v18" style="animation-delay:-1.4s"/>
+    <path d="M58 8v12" style="animation-delay:-1.2s"/>
+    <path d="M64 6v16" style="animation-delay:-1s"/>
+    <path d="M70 10v8" style="animation-delay:-.8s"/>
+    <path d="M76 12v4" style="animation-delay:-.6s"/>
+  </g>
+</svg>
