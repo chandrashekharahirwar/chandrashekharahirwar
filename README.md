@@ -11,20 +11,20 @@ I build dashboards that explain what triggered an alert, whether it came from a 
 
 <a href="https://github.com/chandrashekharahirwar/ResQMine">
   <picture>
-    <source media="(max-width: 620px)" srcset="./assets/motion/mine-monitor-mobile.svg" />
-    <img src="./assets/motion/mine-monitor.svg" width="100%" alt="ResQMine simulation with four underground zones. Zone 2 turns red when gas, temperature and vibration raise its risk score from 0% to 80%. The control room logs a mock SMS." />
+    <source media="(max-width: 620px)" srcset="./assets/motion/flow-mobile.svg" />
+    <img src="./assets/motion/flow.svg" width="100%" alt="ResQMine sends simulated sensor readings through MQTT to the dashboard. Open the project." />
   </picture>
 </a>
 
 **[<img src="./assets/motion/sensor.svg" width="20" height="20" align="middle" alt="" /> ResQMine](https://github.com/chandrashekharahirwar/ResQMine)** · Mine safety  
-I [contributed to the system architecture](https://github.com/chandrashekharahirwar/ResQMine/commit/d34fd3a5fa9d26d98244abb0bb6fea8f7e94971f) for our Smart India Hackathon prototype. The control room monitors four simulated mine zones. In this demo, a gas anomaly near the main conveyor triggers a critical alert in Zone 2.
+I [contributed to the system architecture](https://github.com/chandrashekharahirwar/ResQMine/commit/d34fd3a5fa9d26d98244abb0bb6fea8f7e94971f) for our Smart India Hackathon prototype. It simulates four mine zones and shows which sensor readings triggered each alert.
 
 <details>
-<summary>Why is the Zone 2 risk score 80%?</summary>
+<summary>See how Zone 2 reaches a critical risk score</summary>
 
 <picture><img src="./assets/zone-2.svg" width="100%" alt="Zone 2 simulation. Gas adds 0.3, vibration adds 0.3 and temperature adds 0.2 for a critical score of 0.8." /></picture>
 
-The [simulator](https://github.com/chandrashekharahirwar/ResQMine/blob/main/simulation/simulator.js) sends readings to an MQTT broker. The Node.js [risk engine](https://github.com/chandrashekharahirwar/ResQMine/blob/main/backend/src/services/riskEngine.js) scores vibration (+0.3), temperature (+0.2) and gas (+0.3). The backend sends the result to the React dashboard over [Socket.IO](https://github.com/chandrashekharahirwar/ResQMine/blob/main/backend/src/services/socketService.js). The animation shows a mock SMS and uses sample data.
+The [simulator](https://github.com/chandrashekharahirwar/ResQMine/blob/main/simulation/simulator.js) sends readings over MQTT. The [risk engine](https://github.com/chandrashekharahirwar/ResQMine/blob/main/backend/src/services/riskEngine.js) combines the readings into a risk score that the dashboard displays.
 
 </details>
 
