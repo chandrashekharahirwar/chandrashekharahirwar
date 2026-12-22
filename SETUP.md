@@ -4,10 +4,10 @@ GitHub displays [README.md](README.md) from the main branch. Its [animations](as
 
 ## Edit the animations
 
-The intro, ResQMine diagram, RoadSOS route and skills strip have compact variants for screens up to 620 px. Update both files in each pair. The CSS in each SVG respects the reader’s reduced motion preference. The main skills list is available even when the scrolling strip is paused.
+The intro, ResQMine simulation, RoadSOS route and skills strip have compact variants for screens up to 620 px. Update both files in each pair. The CSS in each SVG respects the reader’s reduced motion preference. The main skills list is available even when the scrolling strip is paused.
 
 - The intro uses vector lettering. The accent colour and orbit speed live in the SVG's gradients and style block.
-- The ResQMine diagram shows the sensor, MQTT and dashboard sequence over 4.8 seconds. Its [sample alert](assets/zone-2.svg) illustrates the project's [scoring rules](https://github.com/chandrashekharahirwar/ResQMine/blob/main/backend/src/services/riskEngine.js).
+- The [ResQMine mine view](assets/motion/mine-monitor.svg) and its [phone layout](assets/motion/mine-monitor-mobile.svg) run the same 12-second example. Zone 2 turns critical at 3 seconds, the mock SMS appears at 3.84 seconds and the baseline returns at 9.6 seconds. The static view shows the critical state. The four zones are schematic. The [sample alert](assets/zone-2.svg) explains the prototype’s [scoring rules](https://github.com/chandrashekharahirwar/ResQMine/blob/main/backend/src/services/riskEngine.js). No sensor connection or messaging service is used by the README.
 - The RoadSOS map uses a nine-second loop. Keep the ambulance positions and the road path in sync.
 - The skills strip repeats a group twice for a continuous loop. Update the CSS travel distance when changing the group's width.
 
