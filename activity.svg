@@ -1,0 +1,504 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="408" viewBox="0 0 1080 408" role="img">
+  <title>GitHub activity from Dec 21, 2025 to Dec 26, 2026</title>
+  <desc>94 contributions on 18 days. Current streak 5 days. Best streak in this period 5 days. Taller buildings represent more contributions per day on a logarithmic scale.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#081a30"/><stop offset=".55" stop-color="#0b1d35"/><stop offset="1" stop-color="#0e2e3b"/></linearGradient>
+    <g id="tile"><path d="M0 0h16l-8 7H-8Z" fill="#253255" stroke="#35466c" stroke-width=".7"/></g>
+  </defs>
+  <style>
+    text{font-family:Arial,Helvetica,sans-serif}
+    @media (prefers-reduced-motion:no-preference) {
+      .pulse{animation:blink 3s ease-in-out infinite}
+      @keyframes blink{50%{opacity:.26}}
+      .rise{animation:build .85s cubic-bezier(.19,.7,.31,1) var(--start) both; transform-origin:0 7px}
+      @keyframes build{from{transform:scaleY(.04)}to{transform:scaleY(1)}}
+      .windows{animation:lights 6s ease-in-out var(--start) infinite}
+      @keyframes lights{0%,35%,100%{opacity:.54}17%{opacity:1}}
+      .ground{animation:scan 9s ease-in-out infinite}
+      @keyframes scan{0%,65%,100%{opacity:.78}36%{opacity:1}}
+    }
+  </style>
+  <rect width="1080" height="408" rx="23" fill="url(#bg)"/>
+  <path d="M38 338h1004" stroke="#3e3a62"/>
+<text x="135" y="58" text-anchor="middle" font-size="43" fill="#77f7ea" font-weight="700">94</text>
+<text x="135" y="91" text-anchor="middle" font-size="23" fill="#e2e6ff" font-weight="500">Contributions</text>
+<text x="405" y="58" text-anchor="middle" font-size="43" fill="#83c9ff" font-weight="700">18</text>
+<text x="405" y="91" text-anchor="middle" font-size="23" fill="#e2e6ff" font-weight="500">Active days</text>
+<path d="M270 28v64" stroke="#394164"/>
+<text x="675" y="58" text-anchor="middle" font-size="43" fill="#cbabff" font-weight="700">5 days</text>
+<text x="675" y="91" text-anchor="middle" font-size="23" fill="#e2e6ff" font-weight="500">Current streak</text>
+<path d="M540 28v64" stroke="#394164"/>
+<text x="945" y="58" text-anchor="middle" font-size="43" fill="#ff9db0" font-weight="700">5 days</text>
+<text x="945" y="91" text-anchor="middle" font-size="23" fill="#e2e6ff" font-weight="500">Best streak</text>
+<path d="M810 28v64" stroke="#394164"/>
+<use class="ground" style="animation-delay:-6.89s" href="#tile" x="106" y="209"/>
+<use class="ground" style="animation-delay:-6.76s" href="#tile" x="123" y="209"/>
+<use class="ground" style="animation-delay:-6.63s" href="#tile" x="141" y="209"/>
+<use class="ground" style="animation-delay:-6.50s" href="#tile" x="158" y="209"/>
+<use class="ground" style="animation-delay:-6.37s" href="#tile" x="176" y="209"/>
+<use class="ground" style="animation-delay:-6.24s" href="#tile" x="193" y="209"/>
+<use class="ground" style="animation-delay:-6.11s" href="#tile" x="211" y="209"/>
+<use class="ground" style="animation-delay:-5.98s" href="#tile" x="228" y="209"/>
+<use class="ground" style="animation-delay:-5.85s" href="#tile" x="245" y="209"/>
+<use class="ground" style="animation-delay:-5.72s" href="#tile" x="263" y="209"/>
+<use class="ground" style="animation-delay:-5.59s" href="#tile" x="280" y="209"/>
+<use class="ground" style="animation-delay:-5.46s" href="#tile" x="298" y="209"/>
+<use class="ground" style="animation-delay:-5.33s" href="#tile" x="315" y="209"/>
+<use class="ground" style="animation-delay:-5.20s" href="#tile" x="333" y="209"/>
+<use class="ground" style="animation-delay:-5.07s" href="#tile" x="350" y="209"/>
+<use class="ground" style="animation-delay:-4.94s" href="#tile" x="368" y="209"/>
+<use class="ground" style="animation-delay:-4.81s" href="#tile" x="385" y="209"/>
+<use class="ground" style="animation-delay:-4.68s" href="#tile" x="402" y="209"/>
+<use class="ground" style="animation-delay:-4.55s" href="#tile" x="420" y="209"/>
+<use class="ground" style="animation-delay:-4.42s" href="#tile" x="437" y="209"/>
+<use class="ground" style="animation-delay:-4.29s" href="#tile" x="455" y="209"/>
+<use class="ground" style="animation-delay:-4.16s" href="#tile" x="472" y="209"/>
+<use class="ground" style="animation-delay:-4.03s" href="#tile" x="490" y="209"/>
+<g transform="translate(507 209)"><title>2026-05-31 · 10</title>
+        <g class="rise" style="--start:0.83s">
+        <path d="M-8 7H8v-73H-8Z" fill="#ff7867"/><path d="M8 7l8-7v-73l-8 7Z" fill="#be3958"/>
+        <path d="M0 -73h16l-8 7H-8Z" fill="#ffe19d"/>
+<path class="windows" d="M-5 2v-63m5 0v63m5 0v-63" stroke="#ffe19d" stroke-width="1.8" stroke-dasharray="2 4" opacity=".65"/>
+<circle class="pulse" cx="4" cy="-78" r="2.6" fill="#fff1b0" style="animation-delay:-1.7999999999999998s"/>
+</g></g>
+<use class="ground" style="animation-delay:-3.77s" href="#tile" x="524" y="209"/>
+<use class="ground" style="animation-delay:-3.64s" href="#tile" x="542" y="209"/>
+<use class="ground" style="animation-delay:-3.51s" href="#tile" x="559" y="209"/>
+<use class="ground" style="animation-delay:-3.38s" href="#tile" x="577" y="209"/>
+<g transform="translate(594 209)"><title>2026-07-05 · 2</title>
+        <g class="rise" style="--start:1.01s">
+        <path d="M-8 7H8v-38H-8Z" fill="#8060eb"/><path d="M8 7l8-7v-38l-8 7Z" fill="#4635a7"/>
+        <path d="M0 -38h16l-8 7H-8Z" fill="#baa5ff"/>
+<path class="windows" d="M-5 2v-28m5 0v28m5 0v-28" stroke="#baa5ff" stroke-width="1.8" stroke-dasharray="2 4" opacity=".65"/>
+</g></g>
+<use class="ground" style="animation-delay:-3.12s" href="#tile" x="612" y="209"/>
+<use class="ground" style="animation-delay:-2.99s" href="#tile" x="629" y="209"/>
+<use class="ground" style="animation-delay:-2.86s" href="#tile" x="646" y="209"/>
+<use class="ground" style="animation-delay:-2.73s" href="#tile" x="664" y="209"/>
+<use class="ground" style="animation-delay:-2.60s" href="#tile" x="681" y="209"/>
+<use class="ground" style="animation-delay:-2.47s" href="#tile" x="699" y="209"/>
+<use class="ground" style="animation-delay:-2.34s" href="#tile" x="716" y="209"/>
+<use class="ground" style="animation-delay:-2.21s" href="#tile" x="734" y="209"/>
+<use class="ground" style="animation-delay:-2.08s" href="#tile" x="751" y="209"/>
+<g transform="translate(768 209)"><title>2026-09-13 · 3</title>
+        <g class="rise" style="--start:1.37s">
+        <path d="M-8 7H8v-46H-8Z" fill="#8060eb"/><path d="M8 7l8-7v-46l-8 7Z" fill="#4635a7"/>
+        <path d="M0 -46h16l-8 7H-8Z" fill="#baa5ff"/>
+<path class="windows" d="M-5 2v-36m5 0v36m5 0v-36" stroke="#baa5ff" stroke-width="1.8" stroke-dasharray="2 4" opacity=".65"/>
+</g></g>
+<use class="ground" style="animation-delay:-1.82s" href="#tile" x="786" y="209"/>
+<use class="ground" style="animation-delay:-1.69s" href="#tile" x="803" y="209"/>
+<use class="ground" style="animation-delay:-1.56s" href="#tile" x="821" y="209"/>
+<use class="ground" style="animation-delay:-1.43s" href="#tile" x="838" y="209"/>
+<use class="ground" style="animation-delay:-1.30s" href="#tile" x="856" y="209"/>
+<use class="ground" style="animation-delay:-1.17s" href="#tile" x="873" y="209"/>
+<use class="ground" style="animation-delay:-1.04s" href="#tile" x="891" y="209"/>
+<use class="ground" style="animation-delay:-0.91s" href="#tile" x="908" y="209"/>
+<use class="ground" style="animation-delay:-0.78s" href="#tile" x="925" y="209"/>
+<use class="ground" style="animation-delay:-0.65s" href="#tile" x="943" y="209"/>
+<use class="ground" style="animation-delay:-0.52s" href="#tile" x="960" y="209"/>
+<use class="ground" style="animation-delay:-0.39s" href="#tile" x="978" y="209"/>
+<use class="ground" style="animation-delay:-0.26s" href="#tile" x="995" y="209"/>
+<use class="ground" style="animation-delay:-0.13s" href="#tile" x="1013" y="209"/>
+<use class="ground" style="animation-delay:-6.89s" href="#tile" x="97" y="218"/>
+<use class="ground" style="animation-delay:-6.76s" href="#tile" x="114" y="218"/>
+<use class="ground" style="animation-delay:-6.63s" href="#tile" x="132" y="218"/>
+<use class="ground" style="animation-delay:-6.50s" href="#tile" x="149" y="218"/>
+<use class="ground" style="animation-delay:-6.37s" href="#tile" x="167" y="218"/>
+<use class="ground" style="animation-delay:-6.24s" href="#tile" x="184" y="218"/>
+<use class="ground" style="animation-delay:-6.11s" href="#tile" x="202" y="218"/>
+<g transform="translate(219 218)"><title>2026-02-09 · 5</title>
+        <g class="rise" style="--start:0.29s">
+        <path d="M-8 7H8v-56H-8Z" fill="#d74aa4"/><path d="M8 7l8-7v-56l-8 7Z" fill="#672674"/>
+        <path d="M0 -56h16l-8 7H-8Z" fill="#ff99da"/>
+<path class="windows" d="M-5 2v-46m5 0v46m5 0v-46" stroke="#ff99da" stroke-width="1.8" stroke-dasharray="2 4" opacity=".65"/>
+</g></g>
+<use class="ground" style="animation-delay:-5.85s" href="#tile" x="236" y="218"/>
+<use class="ground" style="animation-delay:-5.72s" href="#tile" x="254" y="218"/>
+<use class="ground" style="animation-delay:-5.59s" href="#tile" x="271" y="218"/>
+<use class="ground" style="animation-delay:-5.46s" href="#tile" x="289" y="218"/>
+<use class="ground" style="animation-delay:-5.33s" href="#tile" x="306" y="218"/>
+<use class="ground" style="animation-delay:-5.20s" href="#tile" x="324" y="218"/>
+<use class="ground" style="animation-delay:-5.07s" href="#tile" x="341" y="218"/>
+<use class="ground" style="animation-delay:-4.94s" href="#tile" x="359" y="218"/>
+<use class="ground" style="animation-delay:-4.81s" href="#tile" x="376" y="218"/>
+<use class="ground" style="animation-delay:-4.68s" href="#tile" x="393" y="218"/>
+<use class="ground" style="animation-delay:-4.55s" href="#tile" x="411" y="218"/>
+<use class="ground" style="animation-delay:-4.42s" href="#tile" x="428" y="218"/>
+<use class="ground" style="animation-delay:-4.29s" href="#tile" x="446" y="218"/>
+<use class="ground" style="animation-delay:-4.16s" href="#tile" x="463" y="218"/>
+<use class="ground" style="animation-delay:-4.03s" href="#tile" x="481" y="218"/>
+<use class="ground" style="animation-delay:-3.90s" href="#tile" x="498" y="218"/>
+<use class="ground" style="animation-delay:-3.77s" href="#tile" x="515" y="218"/>
+<use class="ground" style="animation-delay:-3.64s" href="#tile" x="533" y="218"/>
+<use class="ground" style="animation-delay:-3.51s" href="#tile" x="550" y="218"/>
+<use class="ground" style="animation-delay:-3.38s" href="#tile" x="568" y="218"/>
+<use class="ground" style="animation-delay:-3.25s" href="#tile" x="585" y="218"/>
+<use class="ground" style="animation-delay:-3.12s" href="#tile" x="603" y="218"/>
+<use class="ground" style="animation-delay:-2.99s" href="#tile" x="620" y="218"/>
+<use class="ground" style="animation-delay:-2.86s" href="#tile" x="637" y="218"/>
+<use class="ground" style="animation-delay:-2.73s" href="#tile" x="655" y="218"/>
+<use class="ground" style="animation-delay:-2.60s" href="#tile" x="672" y="218"/>
+<use class="ground" style="animation-delay:-2.47s" href="#tile" x="690" y="218"/>
+<use class="ground" style="animation-delay:-2.34s" href="#tile" x="707" y="218"/>
+<use class="ground" style="animation-delay:-2.21s" href="#tile" x="725" y="218"/>
+<use class="ground" style="animation-delay:-2.08s" href="#tile" x="742" y="218"/>
+<use class="ground" style="animation-delay:-1.95s" href="#tile" x="759" y="218"/>
+<use class="ground" style="animation-delay:-1.82s" href="#tile" x="777" y="218"/>
+<use class="ground" style="animation-delay:-1.69s" href="#tile" x="794" y="218"/>
+<use class="ground" style="animation-delay:-1.56s" href="#tile" x="812" y="218"/>
+<use class="ground" style="animation-delay:-1.43s" href="#tile" x="829" y="218"/>
+<use class="ground" style="animation-delay:-1.30s" href="#tile" x="847" y="218"/>
+<use class="ground" style="animation-delay:-1.17s" href="#tile" x="864" y="218"/>
+<use class="ground" style="animation-delay:-1.04s" href="#tile" x="882" y="218"/>
+<use class="ground" style="animation-delay:-0.91s" href="#tile" x="899" y="218"/>
+<use class="ground" style="animation-delay:-0.78s" href="#tile" x="916" y="218"/>
+<use class="ground" style="animation-delay:-0.65s" href="#tile" x="934" y="218"/>
+<use class="ground" style="animation-delay:-0.52s" href="#tile" x="951" y="218"/>
+<use class="ground" style="animation-delay:-0.39s" href="#tile" x="969" y="218"/>
+<use class="ground" style="animation-delay:-0.26s" href="#tile" x="986" y="218"/>
+<g transform="translate(1004 218)"><title>2026-12-21 · 18</title>
+        <g class="rise" style="--start:1.91s">
+        <path d="M-8 7H8v-87H-8Z" fill="#ff7867"/><path d="M8 7l8-7v-87l-8 7Z" fill="#be3958"/>
+        <path d="M0 -87h16l-8 7H-8Z" fill="#ffe19d"/>
+<path class="windows" d="M-5 2v-77m5 0v77m5 0v-77" stroke="#ffe19d" stroke-width="1.8" stroke-dasharray="2 4" opacity=".65"/>
+<circle class="pulse" cx="4" cy="-92" r="2.6" fill="#fff1b0" style="animation-delay:-1.2s"/>
+</g></g>
+<use class="ground" style="animation-delay:-6.89s" href="#tile" x="88" y="227"/>
+<use class="ground" style="animation-delay:-6.76s" href="#tile" x="105" y="227"/>
+<use class="ground" style="animation-delay:-6.63s" href="#tile" x="123" y="227"/>
+<use class="ground" style="animation-delay:-6.50s" href="#tile" x="140" y="227"/>
+<use class="ground" style="animation-delay:-6.37s" href="#tile" x="158" y="227"/>
+<use class="ground" style="animation-delay:-6.24s" href="#tile" x="175" y="227"/>
+<use class="ground" style="animation-delay:-6.11s" href="#tile" x="193" y="227"/>
+<use class="ground" style="animation-delay:-5.98s" href="#tile" x="210" y="227"/>
+<use class="ground" style="animation-delay:-5.85s" href="#tile" x="227" y="227"/>
+<use class="ground" style="animation-delay:-5.72s" href="#tile" x="245" y="227"/>
+<g transform="translate(262 227)"><title>2026-03-03 · 6</title>
+        <g class="rise" style="--start:0.44s">
+        <path d="M-8 7H8v-61H-8Z" fill="#d74aa4"/><path d="M8 7l8-7v-61l-8 7Z" fill="#672674"/>
+        <path d="M0 -61h16l-8 7H-8Z" fill="#ff99da"/>
+<path class="windows" d="M-5 2v-51m5 0v51m5 0v-51" stroke="#ff99da" stroke-width="1.8" stroke-dasharray="2 4" opacity=".65"/>
+</g></g>
+<use class="ground" style="animation-delay:-5.46s" href="#tile" x="280" y="227"/>
+<use class="ground" style="animation-delay:-5.33s" href="#tile" x="297" y="227"/>
+<use class="ground" style="animation-delay:-5.20s" href="#tile" x="315" y="227"/>
+<use class="ground" style="animation-delay:-5.07s" href="#tile" x="332" y="227"/>
+<use class="ground" style="animation-delay:-4.94s" href="#tile" x="350" y="227"/>
+<use class="ground" style="animation-delay:-4.81s" href="#tile" x="367" y="227"/>
+<use class="ground" style="animation-delay:-4.68s" href="#tile" x="384" y="227"/>
+<use class="ground" style="animation-delay:-4.55s" href="#tile" x="402" y="227"/>
+<use class="ground" style="animation-delay:-4.42s" href="#tile" x="419" y="227"/>
+<use class="ground" style="animation-delay:-4.29s" href="#tile" x="437" y="227"/>
+<use class="ground" style="animation-delay:-4.16s" href="#tile" x="454" y="227"/>
+<use class="ground" style="animation-delay:-4.03s" href="#tile" x="472" y="227"/>
+<use class="ground" style="animation-delay:-3.90s" href="#tile" x="489" y="227"/>
+<use class="ground" style="animation-delay:-3.77s" href="#tile" x="506" y="227"/>
+<use class="ground" style="animation-delay:-3.64s" href="#tile" x="524" y="227"/>
+<use class="ground" style="animation-delay:-3.51s" href="#tile" x="541" y="227"/>
+<use class="ground" style="animation-delay:-3.38s" href="#tile" x="559" y="227"/>
+<use class="ground" style="animation-delay:-3.25s" href="#tile" x="576" y="227"/>
+<use class="ground" style="animation-delay:-3.12s" href="#tile" x="594" y="227"/>
+<use class="ground" style="animation-delay:-2.99s" href="#tile" x="611" y="227"/>
+<use class="ground" style="animation-delay:-2.86s" href="#tile" x="628" y="227"/>
+<use class="ground" style="animation-delay:-2.73s" href="#tile" x="646" y="227"/>
+<use class="ground" style="animation-delay:-2.60s" href="#tile" x="663" y="227"/>
+<use class="ground" style="animation-delay:-2.47s" href="#tile" x="681" y="227"/>
+<use class="ground" style="animation-delay:-2.34s" href="#tile" x="698" y="227"/>
+<use class="ground" style="animation-delay:-2.21s" href="#tile" x="716" y="227"/>
+<use class="ground" style="animation-delay:-2.08s" href="#tile" x="733" y="227"/>
+<use class="ground" style="animation-delay:-1.95s" href="#tile" x="750" y="227"/>
+<use class="ground" style="animation-delay:-1.82s" href="#tile" x="768" y="227"/>
+<use class="ground" style="animation-delay:-1.69s" href="#tile" x="785" y="227"/>
+<use class="ground" style="animation-delay:-1.56s" href="#tile" x="803" y="227"/>
+<use class="ground" style="animation-delay:-1.43s" href="#tile" x="820" y="227"/>
+<use class="ground" style="animation-delay:-1.30s" href="#tile" x="838" y="227"/>
+<use class="ground" style="animation-delay:-1.17s" href="#tile" x="855" y="227"/>
+<use class="ground" style="animation-delay:-1.04s" href="#tile" x="873" y="227"/>
+<use class="ground" style="animation-delay:-0.91s" href="#tile" x="890" y="227"/>
+<use class="ground" style="animation-delay:-0.78s" href="#tile" x="907" y="227"/>
+<use class="ground" style="animation-delay:-0.65s" href="#tile" x="925" y="227"/>
+<use class="ground" style="animation-delay:-0.52s" href="#tile" x="942" y="227"/>
+<use class="ground" style="animation-delay:-0.39s" href="#tile" x="960" y="227"/>
+<use class="ground" style="animation-delay:-0.26s" href="#tile" x="977" y="227"/>
+<g transform="translate(995 227)"><title>2026-12-22 · 3</title>
+        <g class="rise" style="--start:1.95s">
+        <path d="M-8 7H8v-46H-8Z" fill="#8060eb"/><path d="M8 7l8-7v-46l-8 7Z" fill="#4635a7"/>
+        <path d="M0 -46h16l-8 7H-8Z" fill="#baa5ff"/>
+<path class="windows" d="M-5 2v-36m5 0v36m5 0v-36" stroke="#baa5ff" stroke-width="1.8" stroke-dasharray="2 4" opacity=".65"/>
+</g></g>
+<use class="ground" style="animation-delay:-6.89s" href="#tile" x="79" y="236"/>
+<use class="ground" style="animation-delay:-6.76s" href="#tile" x="96" y="236"/>
+<use class="ground" style="animation-delay:-6.63s" href="#tile" x="114" y="236"/>
+<use class="ground" style="animation-delay:-6.50s" href="#tile" x="131" y="236"/>
+<use class="ground" style="animation-delay:-6.37s" href="#tile" x="149" y="236"/>
+<use class="ground" style="animation-delay:-6.24s" href="#tile" x="166" y="236"/>
+<use class="ground" style="animation-delay:-6.11s" href="#tile" x="184" y="236"/>
+<use class="ground" style="animation-delay:-5.98s" href="#tile" x="201" y="236"/>
+<use class="ground" style="animation-delay:-5.85s" href="#tile" x="218" y="236"/>
+<use class="ground" style="animation-delay:-5.72s" href="#tile" x="236" y="236"/>
+<use class="ground" style="animation-delay:-5.59s" href="#tile" x="253" y="236"/>
+<use class="ground" style="animation-delay:-5.46s" href="#tile" x="271" y="236"/>
+<use class="ground" style="animation-delay:-5.33s" href="#tile" x="288" y="236"/>
+<use class="ground" style="animation-delay:-5.20s" href="#tile" x="306" y="236"/>
+<use class="ground" style="animation-delay:-5.07s" href="#tile" x="323" y="236"/>
+<use class="ground" style="animation-delay:-4.94s" href="#tile" x="341" y="236"/>
+<use class="ground" style="animation-delay:-4.81s" href="#tile" x="358" y="236"/>
+<use class="ground" style="animation-delay:-4.68s" href="#tile" x="375" y="236"/>
+<use class="ground" style="animation-delay:-4.55s" href="#tile" x="393" y="236"/>
+<use class="ground" style="animation-delay:-4.42s" href="#tile" x="410" y="236"/>
+<use class="ground" style="animation-delay:-4.29s" href="#tile" x="428" y="236"/>
+<use class="ground" style="animation-delay:-4.16s" href="#tile" x="445" y="236"/>
+<use class="ground" style="animation-delay:-4.03s" href="#tile" x="463" y="236"/>
+<use class="ground" style="animation-delay:-3.90s" href="#tile" x="480" y="236"/>
+<use class="ground" style="animation-delay:-3.77s" href="#tile" x="497" y="236"/>
+<use class="ground" style="animation-delay:-3.64s" href="#tile" x="515" y="236"/>
+<use class="ground" style="animation-delay:-3.51s" href="#tile" x="532" y="236"/>
+<use class="ground" style="animation-delay:-3.38s" href="#tile" x="550" y="236"/>
+<use class="ground" style="animation-delay:-3.25s" href="#tile" x="567" y="236"/>
+<use class="ground" style="animation-delay:-3.12s" href="#tile" x="585" y="236"/>
+<use class="ground" style="animation-delay:-2.99s" href="#tile" x="602" y="236"/>
+<use class="ground" style="animation-delay:-2.86s" href="#tile" x="619" y="236"/>
+<use class="ground" style="animation-delay:-2.73s" href="#tile" x="637" y="236"/>
+<use class="ground" style="animation-delay:-2.60s" href="#tile" x="654" y="236"/>
+<use class="ground" style="animation-delay:-2.47s" href="#tile" x="672" y="236"/>
+<use class="ground" style="animation-delay:-2.34s" href="#tile" x="689" y="236"/>
+<use class="ground" style="animation-delay:-2.21s" href="#tile" x="707" y="236"/>
+<use class="ground" style="animation-delay:-2.08s" href="#tile" x="724" y="236"/>
+<use class="ground" style="animation-delay:-1.95s" href="#tile" x="741" y="236"/>
+<use class="ground" style="animation-delay:-1.82s" href="#tile" x="759" y="236"/>
+<use class="ground" style="animation-delay:-1.69s" href="#tile" x="776" y="236"/>
+<use class="ground" style="animation-delay:-1.56s" href="#tile" x="794" y="236"/>
+<use class="ground" style="animation-delay:-1.43s" href="#tile" x="811" y="236"/>
+<use class="ground" style="animation-delay:-1.30s" href="#tile" x="829" y="236"/>
+<use class="ground" style="animation-delay:-1.17s" href="#tile" x="846" y="236"/>
+<use class="ground" style="animation-delay:-1.04s" href="#tile" x="864" y="236"/>
+<use class="ground" style="animation-delay:-0.91s" href="#tile" x="881" y="236"/>
+<use class="ground" style="animation-delay:-0.78s" href="#tile" x="898" y="236"/>
+<use class="ground" style="animation-delay:-0.65s" href="#tile" x="916" y="236"/>
+<use class="ground" style="animation-delay:-0.52s" href="#tile" x="933" y="236"/>
+<use class="ground" style="animation-delay:-0.39s" href="#tile" x="951" y="236"/>
+<use class="ground" style="animation-delay:-0.26s" href="#tile" x="968" y="236"/>
+<g transform="translate(986 236)"><title>2026-12-23 · 7</title>
+        <g class="rise" style="--start:1.99s">
+        <path d="M-8 7H8v-64H-8Z" fill="#d74aa4"/><path d="M8 7l8-7v-64l-8 7Z" fill="#672674"/>
+        <path d="M0 -64h16l-8 7H-8Z" fill="#ff99da"/>
+<path class="windows" d="M-5 2v-54m5 0v54m5 0v-54" stroke="#ff99da" stroke-width="1.8" stroke-dasharray="2 4" opacity=".65"/>
+<circle class="pulse" cx="4" cy="-69" r="2.6" fill="#fff1b0" style="animation-delay:-1.2s"/>
+</g></g>
+<use class="ground" style="animation-delay:-6.89s" href="#tile" x="70" y="245"/>
+<use class="ground" style="animation-delay:-6.76s" href="#tile" x="87" y="245"/>
+<use class="ground" style="animation-delay:-6.63s" href="#tile" x="105" y="245"/>
+<use class="ground" style="animation-delay:-6.50s" href="#tile" x="122" y="245"/>
+<use class="ground" style="animation-delay:-6.37s" href="#tile" x="140" y="245"/>
+<use class="ground" style="animation-delay:-6.24s" href="#tile" x="157" y="245"/>
+<use class="ground" style="animation-delay:-6.11s" href="#tile" x="175" y="245"/>
+<use class="ground" style="animation-delay:-5.98s" href="#tile" x="192" y="245"/>
+<use class="ground" style="animation-delay:-5.85s" href="#tile" x="209" y="245"/>
+<use class="ground" style="animation-delay:-5.72s" href="#tile" x="227" y="245"/>
+<use class="ground" style="animation-delay:-5.59s" href="#tile" x="244" y="245"/>
+<use class="ground" style="animation-delay:-5.46s" href="#tile" x="262" y="245"/>
+<use class="ground" style="animation-delay:-5.33s" href="#tile" x="279" y="245"/>
+<use class="ground" style="animation-delay:-5.20s" href="#tile" x="297" y="245"/>
+<use class="ground" style="animation-delay:-5.07s" href="#tile" x="314" y="245"/>
+<use class="ground" style="animation-delay:-4.94s" href="#tile" x="332" y="245"/>
+<use class="ground" style="animation-delay:-4.81s" href="#tile" x="349" y="245"/>
+<use class="ground" style="animation-delay:-4.68s" href="#tile" x="366" y="245"/>
+<use class="ground" style="animation-delay:-4.55s" href="#tile" x="384" y="245"/>
+<use class="ground" style="animation-delay:-4.42s" href="#tile" x="401" y="245"/>
+<use class="ground" style="animation-delay:-4.29s" href="#tile" x="419" y="245"/>
+<use class="ground" style="animation-delay:-4.16s" href="#tile" x="436" y="245"/>
+<g transform="translate(454 245)"><title>2026-05-28 · 14</title>
+        <g class="rise" style="--start:0.95s">
+        <path d="M-8 7H8v-81H-8Z" fill="#ff7867"/><path d="M8 7l8-7v-81l-8 7Z" fill="#be3958"/>
+        <path d="M0 -81h16l-8 7H-8Z" fill="#ffe19d"/>
+<path class="windows" d="M-5 2v-71m5 0v71m5 0v-71" stroke="#ffe19d" stroke-width="1.8" stroke-dasharray="2 4" opacity=".65"/>
+<circle class="pulse" cx="4" cy="-86" r="2.6" fill="#fff1b0" style="animation-delay:-1.2s"/>
+</g></g>
+<g transform="translate(471 245)"><title>2026-06-04 · 4</title>
+        <g class="rise" style="--start:0.99s">
+        <path d="M-8 7H8v-52H-8Z" fill="#8060eb"/><path d="M8 7l8-7v-52l-8 7Z" fill="#4635a7"/>
+        <path d="M0 -52h16l-8 7H-8Z" fill="#baa5ff"/>
+<path class="windows" d="M-5 2v-42m5 0v42m5 0v-42" stroke="#baa5ff" stroke-width="1.8" stroke-dasharray="2 4" opacity=".65"/>
+</g></g>
+<use class="ground" style="animation-delay:-3.77s" href="#tile" x="488" y="245"/>
+<use class="ground" style="animation-delay:-3.64s" href="#tile" x="506" y="245"/>
+<use class="ground" style="animation-delay:-3.51s" href="#tile" x="523" y="245"/>
+<use class="ground" style="animation-delay:-3.38s" href="#tile" x="541" y="245"/>
+<use class="ground" style="animation-delay:-3.25s" href="#tile" x="558" y="245"/>
+<use class="ground" style="animation-delay:-3.12s" href="#tile" x="576" y="245"/>
+<use class="ground" style="animation-delay:-2.99s" href="#tile" x="593" y="245"/>
+<use class="ground" style="animation-delay:-2.86s" href="#tile" x="610" y="245"/>
+<use class="ground" style="animation-delay:-2.73s" href="#tile" x="628" y="245"/>
+<use class="ground" style="animation-delay:-2.60s" href="#tile" x="645" y="245"/>
+<use class="ground" style="animation-delay:-2.47s" href="#tile" x="663" y="245"/>
+<use class="ground" style="animation-delay:-2.34s" href="#tile" x="680" y="245"/>
+<use class="ground" style="animation-delay:-2.21s" href="#tile" x="698" y="245"/>
+<use class="ground" style="animation-delay:-2.08s" href="#tile" x="715" y="245"/>
+<use class="ground" style="animation-delay:-1.95s" href="#tile" x="732" y="245"/>
+<use class="ground" style="animation-delay:-1.82s" href="#tile" x="750" y="245"/>
+<use class="ground" style="animation-delay:-1.69s" href="#tile" x="767" y="245"/>
+<use class="ground" style="animation-delay:-1.56s" href="#tile" x="785" y="245"/>
+<use class="ground" style="animation-delay:-1.43s" href="#tile" x="802" y="245"/>
+<use class="ground" style="animation-delay:-1.30s" href="#tile" x="820" y="245"/>
+<use class="ground" style="animation-delay:-1.17s" href="#tile" x="837" y="245"/>
+<use class="ground" style="animation-delay:-1.04s" href="#tile" x="855" y="245"/>
+<use class="ground" style="animation-delay:-0.91s" href="#tile" x="872" y="245"/>
+<use class="ground" style="animation-delay:-0.78s" href="#tile" x="889" y="245"/>
+<use class="ground" style="animation-delay:-0.65s" href="#tile" x="907" y="245"/>
+<use class="ground" style="animation-delay:-0.52s" href="#tile" x="924" y="245"/>
+<use class="ground" style="animation-delay:-0.39s" href="#tile" x="942" y="245"/>
+<use class="ground" style="animation-delay:-0.26s" href="#tile" x="959" y="245"/>
+<g transform="translate(977 245)"><title>2026-12-24 · 3</title>
+        <g class="rise" style="--start:2.03s">
+        <path d="M-8 7H8v-46H-8Z" fill="#8060eb"/><path d="M8 7l8-7v-46l-8 7Z" fill="#4635a7"/>
+        <path d="M0 -46h16l-8 7H-8Z" fill="#baa5ff"/>
+<path class="windows" d="M-5 2v-36m5 0v36m5 0v-36" stroke="#baa5ff" stroke-width="1.8" stroke-dasharray="2 4" opacity=".65"/>
+</g></g>
+<use class="ground" style="animation-delay:-6.89s" href="#tile" x="61" y="254"/>
+<use class="ground" style="animation-delay:-6.76s" href="#tile" x="78" y="254"/>
+<use class="ground" style="animation-delay:-6.63s" href="#tile" x="96" y="254"/>
+<use class="ground" style="animation-delay:-6.50s" href="#tile" x="113" y="254"/>
+<use class="ground" style="animation-delay:-6.37s" href="#tile" x="131" y="254"/>
+<use class="ground" style="animation-delay:-6.24s" href="#tile" x="148" y="254"/>
+<use class="ground" style="animation-delay:-6.11s" href="#tile" x="166" y="254"/>
+<use class="ground" style="animation-delay:-5.98s" href="#tile" x="183" y="254"/>
+<use class="ground" style="animation-delay:-5.85s" href="#tile" x="200" y="254"/>
+<use class="ground" style="animation-delay:-5.72s" href="#tile" x="218" y="254"/>
+<use class="ground" style="animation-delay:-5.59s" href="#tile" x="235" y="254"/>
+<use class="ground" style="animation-delay:-5.46s" href="#tile" x="253" y="254"/>
+<use class="ground" style="animation-delay:-5.33s" href="#tile" x="270" y="254"/>
+<use class="ground" style="animation-delay:-5.20s" href="#tile" x="288" y="254"/>
+<use class="ground" style="animation-delay:-5.07s" href="#tile" x="305" y="254"/>
+<use class="ground" style="animation-delay:-4.94s" href="#tile" x="323" y="254"/>
+<use class="ground" style="animation-delay:-4.81s" href="#tile" x="340" y="254"/>
+<use class="ground" style="animation-delay:-4.68s" href="#tile" x="357" y="254"/>
+<use class="ground" style="animation-delay:-4.55s" href="#tile" x="375" y="254"/>
+<use class="ground" style="animation-delay:-4.42s" href="#tile" x="392" y="254"/>
+<use class="ground" style="animation-delay:-4.29s" href="#tile" x="410" y="254"/>
+<use class="ground" style="animation-delay:-4.16s" href="#tile" x="427" y="254"/>
+<g transform="translate(445 254)"><title>2026-05-29 · 2</title>
+        <g class="rise" style="--start:0.99s">
+        <path d="M-8 7H8v-38H-8Z" fill="#8060eb"/><path d="M8 7l8-7v-38l-8 7Z" fill="#4635a7"/>
+        <path d="M0 -38h16l-8 7H-8Z" fill="#baa5ff"/>
+<path class="windows" d="M-5 2v-28m5 0v28m5 0v-28" stroke="#baa5ff" stroke-width="1.8" stroke-dasharray="2 4" opacity=".65"/>
+</g></g>
+<g transform="translate(462 254)"><title>2026-06-05 · 2</title>
+        <g class="rise" style="--start:1.03s">
+        <path d="M-8 7H8v-38H-8Z" fill="#8060eb"/><path d="M8 7l8-7v-38l-8 7Z" fill="#4635a7"/>
+        <path d="M0 -38h16l-8 7H-8Z" fill="#baa5ff"/>
+<path class="windows" d="M-5 2v-28m5 0v28m5 0v-28" stroke="#baa5ff" stroke-width="1.8" stroke-dasharray="2 4" opacity=".65"/>
+</g></g>
+<use class="ground" style="animation-delay:-3.77s" href="#tile" x="479" y="254"/>
+<use class="ground" style="animation-delay:-3.64s" href="#tile" x="497" y="254"/>
+<use class="ground" style="animation-delay:-3.51s" href="#tile" x="514" y="254"/>
+<use class="ground" style="animation-delay:-3.38s" href="#tile" x="532" y="254"/>
+<use class="ground" style="animation-delay:-3.25s" href="#tile" x="549" y="254"/>
+<use class="ground" style="animation-delay:-3.12s" href="#tile" x="567" y="254"/>
+<use class="ground" style="animation-delay:-2.99s" href="#tile" x="584" y="254"/>
+<use class="ground" style="animation-delay:-2.86s" href="#tile" x="601" y="254"/>
+<use class="ground" style="animation-delay:-2.73s" href="#tile" x="619" y="254"/>
+<use class="ground" style="animation-delay:-2.60s" href="#tile" x="636" y="254"/>
+<use class="ground" style="animation-delay:-2.47s" href="#tile" x="654" y="254"/>
+<use class="ground" style="animation-delay:-2.34s" href="#tile" x="671" y="254"/>
+<use class="ground" style="animation-delay:-2.21s" href="#tile" x="689" y="254"/>
+<use class="ground" style="animation-delay:-2.08s" href="#tile" x="706" y="254"/>
+<use class="ground" style="animation-delay:-1.95s" href="#tile" x="723" y="254"/>
+<use class="ground" style="animation-delay:-1.82s" href="#tile" x="741" y="254"/>
+<use class="ground" style="animation-delay:-1.69s" href="#tile" x="758" y="254"/>
+<use class="ground" style="animation-delay:-1.56s" href="#tile" x="776" y="254"/>
+<use class="ground" style="animation-delay:-1.43s" href="#tile" x="793" y="254"/>
+<use class="ground" style="animation-delay:-1.30s" href="#tile" x="811" y="254"/>
+<use class="ground" style="animation-delay:-1.17s" href="#tile" x="828" y="254"/>
+<use class="ground" style="animation-delay:-1.04s" href="#tile" x="846" y="254"/>
+<use class="ground" style="animation-delay:-0.91s" href="#tile" x="863" y="254"/>
+<use class="ground" style="animation-delay:-0.78s" href="#tile" x="880" y="254"/>
+<use class="ground" style="animation-delay:-0.65s" href="#tile" x="898" y="254"/>
+<use class="ground" style="animation-delay:-0.52s" href="#tile" x="915" y="254"/>
+<use class="ground" style="animation-delay:-0.39s" href="#tile" x="933" y="254"/>
+<use class="ground" style="animation-delay:-0.26s" href="#tile" x="950" y="254"/>
+<g transform="translate(968 254)"><title>2026-12-25 · 5</title>
+        <g class="rise" style="--start:2.07s">
+        <path d="M-8 7H8v-56H-8Z" fill="#d74aa4"/><path d="M8 7l8-7v-56l-8 7Z" fill="#672674"/>
+        <path d="M0 -56h16l-8 7H-8Z" fill="#ff99da"/>
+<path class="windows" d="M-5 2v-46m5 0v46m5 0v-46" stroke="#ff99da" stroke-width="1.8" stroke-dasharray="2 4" opacity=".65"/>
+</g></g>
+<use class="ground" style="animation-delay:-6.89s" href="#tile" x="52" y="263"/>
+<use class="ground" style="animation-delay:-6.76s" href="#tile" x="69" y="263"/>
+<use class="ground" style="animation-delay:-6.63s" href="#tile" x="87" y="263"/>
+<use class="ground" style="animation-delay:-6.50s" href="#tile" x="104" y="263"/>
+<use class="ground" style="animation-delay:-6.37s" href="#tile" x="122" y="263"/>
+<use class="ground" style="animation-delay:-6.24s" href="#tile" x="139" y="263"/>
+<use class="ground" style="animation-delay:-6.11s" href="#tile" x="157" y="263"/>
+<use class="ground" style="animation-delay:-5.98s" href="#tile" x="174" y="263"/>
+<use class="ground" style="animation-delay:-5.85s" href="#tile" x="191" y="263"/>
+<use class="ground" style="animation-delay:-5.72s" href="#tile" x="209" y="263"/>
+<use class="ground" style="animation-delay:-5.59s" href="#tile" x="226" y="263"/>
+<use class="ground" style="animation-delay:-5.46s" href="#tile" x="244" y="263"/>
+<use class="ground" style="animation-delay:-5.33s" href="#tile" x="261" y="263"/>
+<use class="ground" style="animation-delay:-5.20s" href="#tile" x="279" y="263"/>
+<use class="ground" style="animation-delay:-5.07s" href="#tile" x="296" y="263"/>
+<use class="ground" style="animation-delay:-4.94s" href="#tile" x="314" y="263"/>
+<use class="ground" style="animation-delay:-4.81s" href="#tile" x="331" y="263"/>
+<use class="ground" style="animation-delay:-4.68s" href="#tile" x="348" y="263"/>
+<use class="ground" style="animation-delay:-4.55s" href="#tile" x="366" y="263"/>
+<use class="ground" style="animation-delay:-4.42s" href="#tile" x="383" y="263"/>
+<use class="ground" style="animation-delay:-4.29s" href="#tile" x="401" y="263"/>
+<use class="ground" style="animation-delay:-4.16s" href="#tile" x="418" y="263"/>
+<g transform="translate(436 263)"><title>2026-05-30 · 6</title>
+        <g class="rise" style="--start:1.03s">
+        <path d="M-8 7H8v-61H-8Z" fill="#d74aa4"/><path d="M8 7l8-7v-61l-8 7Z" fill="#672674"/>
+        <path d="M0 -61h16l-8 7H-8Z" fill="#ff99da"/>
+<path class="windows" d="M-5 2v-51m5 0v51m5 0v-51" stroke="#ff99da" stroke-width="1.8" stroke-dasharray="2 4" opacity=".65"/>
+</g></g>
+<g transform="translate(453 263)"><title>2026-06-06 · 2</title>
+        <g class="rise" style="--start:1.07s">
+        <path d="M-8 7H8v-38H-8Z" fill="#8060eb"/><path d="M8 7l8-7v-38l-8 7Z" fill="#4635a7"/>
+        <path d="M0 -38h16l-8 7H-8Z" fill="#baa5ff"/>
+<path class="windows" d="M-5 2v-28m5 0v28m5 0v-28" stroke="#baa5ff" stroke-width="1.8" stroke-dasharray="2 4" opacity=".65"/>
+</g></g>
+<use class="ground" style="animation-delay:-3.77s" href="#tile" x="470" y="263"/>
+<use class="ground" style="animation-delay:-3.64s" href="#tile" x="488" y="263"/>
+<use class="ground" style="animation-delay:-3.51s" href="#tile" x="505" y="263"/>
+<use class="ground" style="animation-delay:-3.38s" href="#tile" x="523" y="263"/>
+<use class="ground" style="animation-delay:-3.25s" href="#tile" x="540" y="263"/>
+<use class="ground" style="animation-delay:-3.12s" href="#tile" x="558" y="263"/>
+<use class="ground" style="animation-delay:-2.99s" href="#tile" x="575" y="263"/>
+<use class="ground" style="animation-delay:-2.86s" href="#tile" x="592" y="263"/>
+<use class="ground" style="animation-delay:-2.73s" href="#tile" x="610" y="263"/>
+<g transform="translate(627 263)"><title>2026-08-15 · 1</title>
+        <g class="rise" style="--start:1.43s">
+        <path d="M-8 7H8v-27H-8Z" fill="#1bbcc8"/><path d="M8 7l8-7v-27l-8 7Z" fill="#13547f"/>
+        <path d="M0 -27h16l-8 7H-8Z" fill="#76fff2"/>
+<path class="windows" d="M-5 2v-17m5 0v17m5 0v-17" stroke="#76fff2" stroke-width="1.8" stroke-dasharray="2 4" opacity=".65"/>
+</g></g>
+<use class="ground" style="animation-delay:-2.47s" href="#tile" x="645" y="263"/>
+<use class="ground" style="animation-delay:-2.34s" href="#tile" x="662" y="263"/>
+<use class="ground" style="animation-delay:-2.21s" href="#tile" x="680" y="263"/>
+<g transform="translate(697 263)"><title>2026-09-12 · 1</title>
+        <g class="rise" style="--start:1.57s">
+        <path d="M-8 7H8v-27H-8Z" fill="#1bbcc8"/><path d="M8 7l8-7v-27l-8 7Z" fill="#13547f"/>
+        <path d="M0 -27h16l-8 7H-8Z" fill="#76fff2"/>
+<path class="windows" d="M-5 2v-17m5 0v17m5 0v-17" stroke="#76fff2" stroke-width="1.8" stroke-dasharray="2 4" opacity=".65"/>
+</g></g>
+<use class="ground" style="animation-delay:-1.95s" href="#tile" x="714" y="263"/>
+<use class="ground" style="animation-delay:-1.82s" href="#tile" x="732" y="263"/>
+<use class="ground" style="animation-delay:-1.69s" href="#tile" x="749" y="263"/>
+<use class="ground" style="animation-delay:-1.56s" href="#tile" x="767" y="263"/>
+<use class="ground" style="animation-delay:-1.43s" href="#tile" x="784" y="263"/>
+<use class="ground" style="animation-delay:-1.30s" href="#tile" x="802" y="263"/>
+<use class="ground" style="animation-delay:-1.17s" href="#tile" x="819" y="263"/>
+<use class="ground" style="animation-delay:-1.04s" href="#tile" x="837" y="263"/>
+<use class="ground" style="animation-delay:-0.91s" href="#tile" x="854" y="263"/>
+<use class="ground" style="animation-delay:-0.78s" href="#tile" x="871" y="263"/>
+<use class="ground" style="animation-delay:-0.65s" href="#tile" x="889" y="263"/>
+<use class="ground" style="animation-delay:-0.52s" href="#tile" x="906" y="263"/>
+<use class="ground" style="animation-delay:-0.39s" href="#tile" x="924" y="263"/>
+<use class="ground" style="animation-delay:-0.26s" href="#tile" x="941" y="263"/>
+<use class="ground" style="animation-delay:-0.13s" href="#tile" x="959" y="263"/>
+<text x="38" y="313" text-anchor="start" font-size="19" fill="#b1c3e7" font-weight="500">Dec 21, 2025</text>
+<text x="540" y="313" text-anchor="middle" font-size="19" fill="#b1c3e7" font-weight="500">One block per day</text>
+<text x="1042" y="313" text-anchor="end" font-size="19" fill="#b1c3e7" font-weight="500">Dec 26, 2026</text>
+<text x="38" y="382" text-anchor="start" font-size="22" fill="#eef4ff" font-weight="500">68 commits   ·   20 pull requests</text>
+<text x="1042" y="382" text-anchor="end" font-size="21" fill="#92e6f1" font-weight="500">Top languages   ·   JavaScript  /  CSS  /  HTML</text>
+</svg>
